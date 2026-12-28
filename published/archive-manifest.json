@@ -1,0 +1,3170 @@
+[
+  {
+    "filename": "Minimal-0.10.zip",
+    "sha256": "c203a3faaa53371f1bed91724f554bc7da58dfd38ba02900193fed833ffebc93",
+    "bytes": 26346680,
+    "members": [
+      {
+        "archive_path": "3MF/00_Fit.3mf",
+        "repo_path": "versions/0.10/final-export/3MF/00_Fit.3mf",
+        "sha256_uncompressed": "89a35d71304e8fb347eadc51f75bd0645c96d5b98159900d764df8b03e179424",
+        "bytes": 484992
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.10/final-export/3MF/01_Black.3mf",
+        "sha256_uncompressed": "11b01f8f8b075d09824454e95e2e3b81870bfbb7421275d8d64287d955bb4189",
+        "bytes": 779214
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.10/final-export/3MF/02_Black.3mf",
+        "sha256_uncompressed": "cbfbe734682d40a0fb091de83cb214e710ff4e319a30c99cfedec557e9f71224",
+        "bytes": 1456314
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.10/final-export/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "e9abf65582dd949fb664f78ce24061272affa4c2991d0b74d315b945f1ec62b0",
+        "bytes": 43917
+      },
+      {
+        "archive_path": "3MF/04_Retainers.3mf",
+        "repo_path": "versions/0.10/final-export/3MF/04_Retainers.3mf",
+        "sha256_uncompressed": "32ac59fd61962190f7becf89132c35acbb90de9094131fe992db546f7b4d0d9e",
+        "bytes": 325238
+      },
+      {
+        "archive_path": "Contact-08.png",
+        "repo_path": "versions/0.10/Contact-08.png",
+        "sha256_uncompressed": "3ed47af7eb29b682ce1674988e82678f9912c860dc19600653f6d811c9166948",
+        "bytes": 34575
+      },
+      {
+        "archive_path": "Exploded.step",
+        "repo_path": "versions/0.10/final-export/Exploded.step",
+        "sha256_uncompressed": "d5fa50ece78b57072dd647729951d02a7876a44b63e04c5eae6531d4cb7f7d75",
+        "bytes": 7202691
+      },
+      {
+        "archive_path": "Fabric.pdf",
+        "repo_path": "versions/0.10/Fabric.pdf",
+        "sha256_uncompressed": "d757e0c425496abf4780826be75834b6b95cee4bf54b98ea640d7c2132bf550b",
+        "bytes": 18211
+      },
+      {
+        "archive_path": "Fabric.svg",
+        "repo_path": "versions/0.10/Fabric.svg",
+        "sha256_uncompressed": "a951600cdfcdb69ade7e39bfb2c186e762c3d91c092f2cc99302403d439c8d93",
+        "bytes": 2533
+      },
+      {
+        "archive_path": "Layout-0.10.step",
+        "repo_path": "versions/0.10/final-export/Layout-0.10.step",
+        "sha256_uncompressed": "a0443f65163b72d05eeb6d8bd32a6b5555554d0a660f9cb36b312bc1de10b482",
+        "bytes": 7323571
+      },
+      {
+        "archive_path": "Layout-Pixel.step",
+        "repo_path": "versions/0.10/final-export/Layout-Pixel.step",
+        "sha256_uncompressed": "a7df09f10877ffa4418ffcaad1212195ed0f0e8aa877f8cf6e663eddc5561a69",
+        "bytes": 6671133
+      },
+      {
+        "archive_path": "Minimal-0.10.pdf",
+        "repo_path": "versions/0.10/final-export/Minimal-0.10.pdf",
+        "sha256_uncompressed": "e2f263d7c306cf57c35a7a440406e57527fd05c510f08aa865f574136899388a",
+        "bytes": 1916628
+      },
+      {
+        "archive_path": "Minimal-0.10.step",
+        "repo_path": "versions/0.10/final-export/Minimal-0.10.step",
+        "sha256_uncompressed": "c3a60583dcd33457e0d04bbd15c0de932b9d6ac2e875100942aca184ec58eacf",
+        "bytes": 5940024
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.10/final-export/Minimal.py",
+        "sha256_uncompressed": "1a33a826b88493e5f5332cb7988c3f37f1d498c59fc0cf87b4276b0a46df4bbb",
+        "bytes": 27420
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.10/Plates.py",
+        "sha256_uncompressed": "d4b65fa468b631a60d2df7c51d7f1510f719577bf50092e06597b1784e56364f",
+        "bytes": 2728
+      },
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.10/final-export/README.txt",
+        "sha256_uncompressed": "87a6ca2f308b9b214615d721c39eedb6daca8c02e5240c88d6edd1792ada0490",
+        "bytes": 22200
+      },
+      {
+        "archive_path": "Render.py",
+        "repo_path": "versions/0.10/Render.py",
+        "sha256_uncompressed": "e0eddad9cc3ce73fd08a64942d4b8acc0371cdbafa2625407efd83686c625e8f",
+        "bytes": 15845
+      },
+      {
+        "archive_path": "STL/Alt_Pixel/02P_Full.stl",
+        "repo_path": "versions/0.10/STL/Alt_Pixel/02P_Full.stl",
+        "sha256_uncompressed": "b45b85674b31a314c545c54a87e60f8d58207deaecaecd28cabccd5676fb759f",
+        "bytes": 433684
+      },
+      {
+        "archive_path": "STL/Alt_Pixel/03P_Full.stl",
+        "repo_path": "versions/0.10/STL/Alt_Pixel/03P_Full.stl",
+        "sha256_uncompressed": "16b6ad66a2b366676ec3379e461da4da4c5f4684dfdb3d10d8419d9d4cc4bf99",
+        "bytes": 149684
+      },
+      {
+        "archive_path": "STL/Alt_Pixel/06P_Short.stl",
+        "repo_path": "versions/0.10/STL/Alt_Pixel/06P_Short.stl",
+        "sha256_uncompressed": "0d692307564863bf990a20c85da4c03a4a3564a3049b3b219285bbcdfdd389a8",
+        "bytes": 712084
+      },
+      {
+        "archive_path": "STL/Alt_Pixel/08P_Pixel.stl",
+        "repo_path": "versions/0.10/STL/Alt_Pixel/08P_Pixel.stl",
+        "sha256_uncompressed": "c95846ee70d198e8ec385ceebc299adcb31dcb66962c0329891deb7d18db7fa8",
+        "bytes": 150084
+      },
+      {
+        "archive_path": "STL/Body/01_Floor.stl",
+        "repo_path": "versions/0.10/STL/Body/01_Floor.stl",
+        "sha256_uncompressed": "3f242794bb588a4ff93cf40d80768cb2c5525acd44fb78e91e9bef16819730f7",
+        "bytes": 1959484
+      },
+      {
+        "archive_path": "STL/Body/02_SideBox.stl",
+        "repo_path": "versions/0.10/STL/Body/02_SideBox.stl",
+        "sha256_uncompressed": "695a0822a1e0646caf4e23a3f3560ce162b46f7e44802ed04cd3d10e5e9393ec",
+        "bytes": 433684
+      },
+      {
+        "archive_path": "STL/Body/03_Hatch.stl",
+        "repo_path": "versions/0.10/STL/Body/03_Hatch.stl",
+        "sha256_uncompressed": "9cefed11e99b31ebd7f1caa44e9d7e1334538645a202c4b2cfedd88a3aecec2f",
+        "bytes": 216084
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.10/final-export/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "3df4bb5f0bcb978b3adce017c5a9b0fcacee3ea2c2c89f47580e558d49e80fd8",
+        "bytes": 570784
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.10/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "4763ac437fc85da69474c9b718f019215e8221522f0f614b74b062369a5e80ff",
+        "bytes": 265984
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.10/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "ceae056e234163f2a575ea29082c5821b7935664d1917c27d0a082074222f62a",
+        "bytes": 952084
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.10/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "109dc3dd51ec1464d005dc0f2e25a6029d002aaf5a35263431d54f42b5be8c09",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.10/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "0154532b42181c1b56f384f31ca2b246ed2c1261507603bd3690dfdc16c883f5",
+        "bytes": 174684
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.10/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/10_Clamp.stl",
+        "repo_path": "versions/0.10/STL/Body/10_Clamp.stl",
+        "sha256_uncompressed": "01dd2ffb8ac4f30842e3d079ef2943bcdb9abb1c5dc81e528ce56dd43495a387",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/11_Clamp.stl",
+        "repo_path": "versions/0.10/STL/Body/11_Clamp.stl",
+        "sha256_uncompressed": "8acb016597b300ba127ffbf02995b6d94a84a7bf77e5f8c402f119d4cfb2f623",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/13_USB_Stop.stl",
+        "repo_path": "versions/0.10/STL/Body/13_USB_Stop.stl",
+        "sha256_uncompressed": "2810a4d09e1d15fc9fb210a19362cd73be049488a661388af031cdd54c92f006",
+        "bytes": 90684
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_1.stl",
+        "repo_path": "versions/0.10/STL/Body/14_ESP_1.stl",
+        "sha256_uncompressed": "d4418c593476d99623fe20c4de540b2c61e22704697ae14887adcf5579c3b1f2",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_2.stl",
+        "repo_path": "versions/0.10/STL/Body/14_ESP_2.stl",
+        "sha256_uncompressed": "9f2510c1f25ef5699c841c0a762fb3da684c2109befffe904393c4a3de4541d0",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_3.stl",
+        "repo_path": "versions/0.10/STL/Body/14_ESP_3.stl",
+        "sha256_uncompressed": "95d60f24dd36c02d57905e9ab1a1e579a5cb351a5e2b496ea9286dbc729c7a6d",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_4.stl",
+        "repo_path": "versions/0.10/STL/Body/14_ESP_4.stl",
+        "sha256_uncompressed": "9f2510c1f25ef5699c841c0a762fb3da684c2109befffe904393c4a3de4541d0",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_1.stl",
+        "repo_path": "versions/0.10/STL/Body/15_AMP_1.stl",
+        "sha256_uncompressed": "15fd015f05a7acdec6dc84454238eb4eed6133c148399014aaeef577687b7c3d",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_2.stl",
+        "repo_path": "versions/0.10/STL/Body/15_AMP_2.stl",
+        "sha256_uncompressed": "734526713492445aabcbc44969465105a244d3f8712e543eac10ed4810bb5aad",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_3.stl",
+        "repo_path": "versions/0.10/STL/Body/15_AMP_3.stl",
+        "sha256_uncompressed": "6028bf3ea206edf0e165e250e0ab027095d47228412f5f2af6d0b2abf4bd6cac",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/16_AUX_1.stl",
+        "repo_path": "versions/0.10/STL/Body/16_AUX_1.stl",
+        "sha256_uncompressed": "e3c07f1819d0e17869572545886087845b60aa604847666aaadea5df2d8a911a",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/16_AUX_2.stl",
+        "repo_path": "versions/0.10/STL/Body/16_AUX_2.stl",
+        "sha256_uncompressed": "0c08a5b55fe6435557d7d37d80f3e577c8cbd45fe7eaa5e0f3c51b75b8bd99db",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_1_1.stl",
+        "repo_path": "versions/0.10/STL/Body/17_Touch_1_1.stl",
+        "sha256_uncompressed": "18bde8dbc60fb861fa760f4e2e9a73d4f7053f30a8ae2fe86faf35f474529dae",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_1_2.stl",
+        "repo_path": "versions/0.10/STL/Body/17_Touch_1_2.stl",
+        "sha256_uncompressed": "10018bd4772bd4b927663ee56ab727e9a91b7f2dc39564ae52f598c56914a435",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_2_1.stl",
+        "repo_path": "versions/0.10/STL/Body/17_Touch_2_1.stl",
+        "sha256_uncompressed": "2b961e8b9a872ed8e1442257d61098fc4fdc50b061e215ecf3d91dc0957047c7",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_2_2.stl",
+        "repo_path": "versions/0.10/STL/Body/17_Touch_2_2.stl",
+        "sha256_uncompressed": "61b7c18e39b4291c574eef122add3099e381c6f236055be4727bd8cb652a7528",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_1_1.stl",
+        "repo_path": "versions/0.10/STL/Body/18_Mic_1_1.stl",
+        "sha256_uncompressed": "b69aece0a6a623ef4314689a47fd1acfc90768d100d7fc4eed289f95350e6416",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_1_2.stl",
+        "repo_path": "versions/0.10/STL/Body/18_Mic_1_2.stl",
+        "sha256_uncompressed": "0f3b6c190aff2d56e6a8949e35384b14b1bdbd96a94f68870bb9c18f7611df64",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_2_1.stl",
+        "repo_path": "versions/0.10/STL/Body/18_Mic_2_1.stl",
+        "sha256_uncompressed": "b69aece0a6a623ef4314689a47fd1acfc90768d100d7fc4eed289f95350e6416",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_2_2.stl",
+        "repo_path": "versions/0.10/STL/Body/18_Mic_2_2.stl",
+        "sha256_uncompressed": "0f3b6c190aff2d56e6a8949e35384b14b1bdbd96a94f68870bb9c18f7611df64",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_1.stl",
+        "repo_path": "versions/0.10/STL/Body/19_Ring_1.stl",
+        "sha256_uncompressed": "38795f2661d8d558734533fda45f46ff4ffe9a5324e396bf23a6ca1b0dd1787e",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_2.stl",
+        "repo_path": "versions/0.10/STL/Body/19_Ring_2.stl",
+        "sha256_uncompressed": "43e75ec83971e70a3f2b9ca18b48471a725a4797364a0e5caebea9db60a49553",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_3.stl",
+        "repo_path": "versions/0.10/STL/Body/19_Ring_3.stl",
+        "sha256_uncompressed": "e42eafc567e9c15f430b78fb4ae0adfcec92bc2e08bf6881a63cf6f07ec371ef",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_4.stl",
+        "repo_path": "versions/0.10/STL/Body/19_Ring_4.stl",
+        "sha256_uncompressed": "7fcd20fefe35e9e97d281dc2e264e4840d1478754bab86e0ce5e1e15b5cff3e4",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_1.stl",
+        "repo_path": "versions/0.10/STL/ESP_254/W254_14_ESP_1.stl",
+        "sha256_uncompressed": "2a76c54776247626b0fd6eb9bc11b89cd10e452f14b3e0cc18fc5bcb4123f16c",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_2.stl",
+        "repo_path": "versions/0.10/STL/ESP_254/W254_14_ESP_2.stl",
+        "sha256_uncompressed": "7d585e905f7ced84feca3ad21492ce9a68755cf501cf7d507a01fe0ce1b1e6c1",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_3.stl",
+        "repo_path": "versions/0.10/STL/ESP_254/W254_14_ESP_3.stl",
+        "sha256_uncompressed": "38200b6da4289adfdce1cb1c9cf870b72bdce04d785be28db10259478bc610df",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_4.stl",
+        "repo_path": "versions/0.10/STL/ESP_254/W254_14_ESP_4.stl",
+        "sha256_uncompressed": "4e7dee6784b45ac5540542056f194e4a249fa6e60c0e77870da55d89a907ca70",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_1.stl",
+        "repo_path": "versions/0.10/STL/ESP_280/W280_14_ESP_1.stl",
+        "sha256_uncompressed": "e71dc094e6e9658da2bde8d704cb04d43e2c65c67520cec5142d2d1f43ae98d9",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_2.stl",
+        "repo_path": "versions/0.10/STL/ESP_280/W280_14_ESP_2.stl",
+        "sha256_uncompressed": "35af0dbb8b03a252d1dcd8150dc9b0e3883c9e79c0ce6ecaad7e70d2b88be971",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_3.stl",
+        "repo_path": "versions/0.10/STL/ESP_280/W280_14_ESP_3.stl",
+        "sha256_uncompressed": "27892718cdce7321fc768d5fcd45bf4f6617634ca0f473280d22a7d35c7cd923",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_4.stl",
+        "repo_path": "versions/0.10/STL/ESP_280/W280_14_ESP_4.stl",
+        "sha256_uncompressed": "d01adff4f4af352a22c989a65b1ace2f8d2c3a888a440effa78e6246ac74580a",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.10/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "9820378318a17c850773e8dcc5405d79d3cc075404be818e3e99d55ecb6be6a8",
+        "bytes": 104384
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.10/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Amp.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Amp.stl",
+        "sha256_uncompressed": "9f11ac6c055967cb1112f2ef4043cff1eca77490a513d8f4b7aa19130d6db2b3",
+        "bytes": 155684
+      },
+      {
+        "archive_path": "STL/Samples/Test_Clock.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Clock.stl",
+        "sha256_uncompressed": "91124ffe48d1c0af9319cb26ec1ac5ec075013dd4d1d558a0ccb69dfa704d7aa",
+        "bytes": 120884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Logic.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Logic.stl",
+        "sha256_uncompressed": "10bb877e12615e3b3a4031efd03fba18e2cdd1a88158204af2cfe0635af1d58f",
+        "bytes": 209884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Mic.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Mic.stl",
+        "sha256_uncompressed": "4cbec25f944a68ab1bb6740c2014c2b1c4a00da375beb8f281646dbf7c21272c",
+        "bytes": 148884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Profile.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Profile.stl",
+        "sha256_uncompressed": "eee6ff74d2c531328d949be2393cf70d9f882187aa9c25dd45952dea9ef787e5",
+        "bytes": 3884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ring.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Ring.stl",
+        "sha256_uncompressed": "009ab33caf87071e9f083a2ab4dc0c83669041f791ba028a3f32f32a5d1e73ad",
+        "bytes": 332284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Skin.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Skin.stl",
+        "sha256_uncompressed": "eb0bf14f14c31c063e5ea3d59c28e2fb59d91b8a837d1c5fcbb39cf551d4a1fc",
+        "bytes": 5484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "97be16ebdc4339cb8183503acb302266ec5201a69c521c9ae3e11f4f6e6ee1c4",
+        "bytes": 7084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "670fedbb76a8fb62ccecca0388b8e6f8b730894ca98906f0e342cf97b7a066e5",
+        "bytes": 59284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "ef2bb4257fe0af5db63429310e618655e8bae06195bedaef97385086baec3a2c",
+        "bytes": 59884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "1f3ca95cd6925102004ba81082c3c73bc7031cbcafe538f3a7294c8f563103a2",
+        "bytes": 122284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.10/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "323b1b3b4a6024a5036de72780201066db77ccc7879fb66f5a58acb96c85bea3",
+        "bytes": 200884
+      },
+      {
+        "archive_path": "Travel.py",
+        "repo_path": "versions/0.10/final-export/Travel.py",
+        "sha256_uncompressed": "7440b3048397570b90301d0353fd8a90dc39f83c0b3cc8e96a11676d2018d165",
+        "bytes": 2881
+      },
+      {
+        "archive_path": "buildplates.txt",
+        "repo_path": "versions/0.10/buildplates.txt",
+        "sha256_uncompressed": "c6b3ca4e0eb85deff743fd1c069ac38424505ce49ac3ceb99135d8d170526037",
+        "bytes": 73
+      },
+      {
+        "archive_path": "hero.png",
+        "repo_path": "versions/0.10/hero.png",
+        "sha256_uncompressed": "b44068bfe2f1c1c9256db3c36a946b5a2d539300a5700557a285c375286307ff",
+        "bytes": 4022496
+      },
+      {
+        "archive_path": "inside.png",
+        "repo_path": "versions/0.10/inside.png",
+        "sha256_uncompressed": "c8dc49b67ac09478f8593ad741ee818de7d2e086fca0c16e590f0ba4989a5e2a",
+        "bytes": 5243183
+      },
+      {
+        "archive_path": "parts.png",
+        "repo_path": "versions/0.10/parts.png",
+        "sha256_uncompressed": "c8d67ee155141c1cdd0eb13f43d4cfc19787c946f0f767523ded7bdb822e5b66",
+        "bytes": 4761049
+      },
+      {
+        "archive_path": "poses.json",
+        "repo_path": "versions/0.10/poses.json",
+        "sha256_uncompressed": "e7c04da522e3605ca33b81d61ef13779670002f1778fced858573e2f3df51051",
+        "bytes": 3461
+      },
+      {
+        "archive_path": "tests.txt",
+        "repo_path": "versions/0.10/final-export/tests.txt",
+        "sha256_uncompressed": "60d0c6420426a8a7c6df870adedce482a4cf1bea69c777eede073872e342ec40",
+        "bytes": 5713
+      },
+      {
+        "archive_path": "travel.txt",
+        "repo_path": "versions/0.10/final-export/travel.txt",
+        "sha256_uncompressed": "53cf0f05aed74e36a600261935fee735c7965719227a37ed62930f5362cee14c",
+        "bytes": 588
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-0.11.zip",
+    "sha256": "de9aea738dfb72ed414d8b8768001c6461302f5ee858f3ca0f682791bf07c3dd",
+    "bytes": 15894064,
+    "members": [
+      {
+        "archive_path": "3MF/00_Fit.3mf",
+        "repo_path": "versions/0.11/3MF/00_Fit.3mf",
+        "sha256_uncompressed": "d6a3842f0744d77281085adae9c9a0c2599654336326feb677ee3a592894296f",
+        "bytes": 508280
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.11/3MF/01_Black.3mf",
+        "sha256_uncompressed": "ead741ec41531d149707e11ec618b169d3e91b2573d14a145fd56c4dd2227fd1",
+        "bytes": 779061
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.11/3MF/02_Black.3mf",
+        "sha256_uncompressed": "1e714bda08f96dd9dc08ec18f72079a7b7d307109c4b1593be3ddc92a85bbd27",
+        "bytes": 1503208
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.11/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "865a4842ff9c5909cbb0075878d5bacf4c95db8c61a6014676ede8f4153ff5e9",
+        "bytes": 43902
+      },
+      {
+        "archive_path": "3MF/04_Retainers.3mf",
+        "repo_path": "versions/0.11/3MF/04_Retainers.3mf",
+        "sha256_uncompressed": "b73b00ce2c756dfcbeb200c1436fdc7378b0de7a5ce6a2d324517fa1c876f432",
+        "bytes": 325493
+      },
+      {
+        "archive_path": "Contact-08.png",
+        "repo_path": "versions/0.11/Contact-08.png",
+        "sha256_uncompressed": "3ed47af7eb29b682ce1674988e82678f9912c860dc19600653f6d811c9166948",
+        "bytes": 34575
+      },
+      {
+        "archive_path": "Exploded.step",
+        "repo_path": "versions/0.11/Exploded.step",
+        "sha256_uncompressed": "e1386a6f4349ed2e5f8847264cd3e7c054cf02e8e597fb948f2224a92b6d9b61",
+        "bytes": 7231786
+      },
+      {
+        "archive_path": "Fabric.pdf",
+        "repo_path": "versions/0.11/Fabric.pdf",
+        "sha256_uncompressed": "4f06dda302ef2e7ca891a7d67fb36c8ba0a90de6539cfe13f80cb99d06cd90f3",
+        "bytes": 18733
+      },
+      {
+        "archive_path": "Fabric.svg",
+        "repo_path": "versions/0.11/Fabric.svg",
+        "sha256_uncompressed": "a6f6b6e65d46ad7fa1fc2b59b24dc4b6346fb15e8a574ebe28d969e4547455a5",
+        "bytes": 2543
+      },
+      {
+        "archive_path": "Layout-0.11.step",
+        "repo_path": "versions/0.11/Layout-0.11.step",
+        "sha256_uncompressed": "4ca0db8834ca4906b8fa23f5d42afd1fef731d9b18e4f61e9502fa6d05fb8d61",
+        "bytes": 7350044
+      },
+      {
+        "archive_path": "Layout-Pixel.step",
+        "repo_path": "versions/0.11/Layout-Pixel.step",
+        "sha256_uncompressed": "30db23ce71d30450322737388a3ff46acc936a911f8cc70cbce4f35a94f1f407",
+        "bytes": 6837342
+      },
+      {
+        "archive_path": "Minimal-0.11.pdf",
+        "repo_path": "versions/0.11/Minimal-0.11.pdf",
+        "sha256_uncompressed": "a27018dfcb887843d4477e25c8f3cf249a65305f474dd45dadb70fb78c6ce6c6",
+        "bytes": 2136691
+      },
+      {
+        "archive_path": "Minimal-0.11.step",
+        "repo_path": "versions/0.11/Minimal-0.11.step",
+        "sha256_uncompressed": "6efd2dcb96b1e38b43250f417b04a6d94cc31f34d3d722352926c72abb7e13af",
+        "bytes": 5899833
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.11/Minimal.py",
+        "sha256_uncompressed": "5b80c212b62976b157235204fc7178ee5e9ad863c8b1622194775dbed0edf603",
+        "bytes": 30333
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.11/Plates.py",
+        "sha256_uncompressed": "d4b65fa468b631a60d2df7c51d7f1510f719577bf50092e06597b1784e56364f",
+        "bytes": 2728
+      },
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.11/README.txt",
+        "sha256_uncompressed": "5140ce5fb7cd273c5f88d566b9ad17d69fba1545f11ec27deb2b8b5baef648d5",
+        "bytes": 24911
+      },
+      {
+        "archive_path": "Render.py",
+        "repo_path": "versions/0.11/Render.py",
+        "sha256_uncompressed": "d6a65b82786a33738dfcb4a6ac67195aa0a36737c5f8d4a4e73da991a587e648",
+        "bytes": 18754
+      },
+      {
+        "archive_path": "STL/Alt_Pixel/06P_Short.stl",
+        "repo_path": "versions/0.11/STL/Alt_Pixel/06P_Short.stl",
+        "sha256_uncompressed": "0d692307564863bf990a20c85da4c03a4a3564a3049b3b219285bbcdfdd389a8",
+        "bytes": 712084
+      },
+      {
+        "archive_path": "STL/Alt_Pixel/08P_Pixel.stl",
+        "repo_path": "versions/0.11/STL/Alt_Pixel/08P_Pixel.stl",
+        "sha256_uncompressed": "c95846ee70d198e8ec385ceebc299adcb31dcb66962c0329891deb7d18db7fa8",
+        "bytes": 150084
+      },
+      {
+        "archive_path": "STL/Body/01_Floor.stl",
+        "repo_path": "versions/0.11/STL/Body/01_Floor.stl",
+        "sha256_uncompressed": "d44eed8faeee75041c12666470452a44d6345cdb669ee9ad0bc682f1c43ab60a",
+        "bytes": 1977684
+      },
+      {
+        "archive_path": "STL/Body/02_Baffle.stl",
+        "repo_path": "versions/0.11/STL/Body/02_Baffle.stl",
+        "sha256_uncompressed": "9287b80a3fccc7a310d79a17db4ccffe4eb48e8214f936f7363eae4b39064cc3",
+        "bytes": 465484
+      },
+      {
+        "archive_path": "STL/Body/03_Chamber.stl",
+        "repo_path": "versions/0.11/STL/Body/03_Chamber.stl",
+        "sha256_uncompressed": "7589212f59b26f2539d7388d11bc90e252d85e914f4e1957c29b3923e31e866a",
+        "bytes": 335484
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.11/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "85681480b6f389018ea545fdc37bd676505d727168b6e7db5135cb5fa29a783c",
+        "bytes": 485184
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.11/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "4763ac437fc85da69474c9b718f019215e8221522f0f614b74b062369a5e80ff",
+        "bytes": 265984
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.11/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "ceae056e234163f2a575ea29082c5821b7935664d1917c27d0a082074222f62a",
+        "bytes": 952084
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.11/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "109dc3dd51ec1464d005dc0f2e25a6029d002aaf5a35263431d54f42b5be8c09",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.11/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "0154532b42181c1b56f384f31ca2b246ed2c1261507603bd3690dfdc16c883f5",
+        "bytes": 174684
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.11/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/10_Clamp.stl",
+        "repo_path": "versions/0.11/STL/Body/10_Clamp.stl",
+        "sha256_uncompressed": "8cf3f5dece6505493def65369761f4a81163f87565cc47fe826db51ed82a7ee3",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/11_Clamp.stl",
+        "repo_path": "versions/0.11/STL/Body/11_Clamp.stl",
+        "sha256_uncompressed": "523f6b341b8de9b60d10365fcb7b1dd94517e56c9bff9a23dc0c81dad88eaa69",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/13_USB_Stop.stl",
+        "repo_path": "versions/0.11/STL/Body/13_USB_Stop.stl",
+        "sha256_uncompressed": "2810a4d09e1d15fc9fb210a19362cd73be049488a661388af031cdd54c92f006",
+        "bytes": 90684
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_1.stl",
+        "repo_path": "versions/0.11/STL/Body/14_ESP_1.stl",
+        "sha256_uncompressed": "d4418c593476d99623fe20c4de540b2c61e22704697ae14887adcf5579c3b1f2",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_2.stl",
+        "repo_path": "versions/0.11/STL/Body/14_ESP_2.stl",
+        "sha256_uncompressed": "9f2510c1f25ef5699c841c0a762fb3da684c2109befffe904393c4a3de4541d0",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_3.stl",
+        "repo_path": "versions/0.11/STL/Body/14_ESP_3.stl",
+        "sha256_uncompressed": "95d60f24dd36c02d57905e9ab1a1e579a5cb351a5e2b496ea9286dbc729c7a6d",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_4.stl",
+        "repo_path": "versions/0.11/STL/Body/14_ESP_4.stl",
+        "sha256_uncompressed": "9f2510c1f25ef5699c841c0a762fb3da684c2109befffe904393c4a3de4541d0",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_1.stl",
+        "repo_path": "versions/0.11/STL/Body/15_AMP_1.stl",
+        "sha256_uncompressed": "15fd015f05a7acdec6dc84454238eb4eed6133c148399014aaeef577687b7c3d",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_2.stl",
+        "repo_path": "versions/0.11/STL/Body/15_AMP_2.stl",
+        "sha256_uncompressed": "734526713492445aabcbc44969465105a244d3f8712e543eac10ed4810bb5aad",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_3.stl",
+        "repo_path": "versions/0.11/STL/Body/15_AMP_3.stl",
+        "sha256_uncompressed": "6028bf3ea206edf0e165e250e0ab027095d47228412f5f2af6d0b2abf4bd6cac",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/16_AUX_1.stl",
+        "repo_path": "versions/0.11/STL/Body/16_AUX_1.stl",
+        "sha256_uncompressed": "e3c07f1819d0e17869572545886087845b60aa604847666aaadea5df2d8a911a",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/16_AUX_2.stl",
+        "repo_path": "versions/0.11/STL/Body/16_AUX_2.stl",
+        "sha256_uncompressed": "0c08a5b55fe6435557d7d37d80f3e577c8cbd45fe7eaa5e0f3c51b75b8bd99db",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_1_1.stl",
+        "repo_path": "versions/0.11/STL/Body/17_Touch_1_1.stl",
+        "sha256_uncompressed": "18bde8dbc60fb861fa760f4e2e9a73d4f7053f30a8ae2fe86faf35f474529dae",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_1_2.stl",
+        "repo_path": "versions/0.11/STL/Body/17_Touch_1_2.stl",
+        "sha256_uncompressed": "10018bd4772bd4b927663ee56ab727e9a91b7f2dc39564ae52f598c56914a435",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_2_1.stl",
+        "repo_path": "versions/0.11/STL/Body/17_Touch_2_1.stl",
+        "sha256_uncompressed": "2b961e8b9a872ed8e1442257d61098fc4fdc50b061e215ecf3d91dc0957047c7",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_2_2.stl",
+        "repo_path": "versions/0.11/STL/Body/17_Touch_2_2.stl",
+        "sha256_uncompressed": "61b7c18e39b4291c574eef122add3099e381c6f236055be4727bd8cb652a7528",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_1_1.stl",
+        "repo_path": "versions/0.11/STL/Body/18_Mic_1_1.stl",
+        "sha256_uncompressed": "b69aece0a6a623ef4314689a47fd1acfc90768d100d7fc4eed289f95350e6416",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_1_2.stl",
+        "repo_path": "versions/0.11/STL/Body/18_Mic_1_2.stl",
+        "sha256_uncompressed": "0f3b6c190aff2d56e6a8949e35384b14b1bdbd96a94f68870bb9c18f7611df64",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_2_1.stl",
+        "repo_path": "versions/0.11/STL/Body/18_Mic_2_1.stl",
+        "sha256_uncompressed": "b69aece0a6a623ef4314689a47fd1acfc90768d100d7fc4eed289f95350e6416",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_2_2.stl",
+        "repo_path": "versions/0.11/STL/Body/18_Mic_2_2.stl",
+        "sha256_uncompressed": "0f3b6c190aff2d56e6a8949e35384b14b1bdbd96a94f68870bb9c18f7611df64",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_1.stl",
+        "repo_path": "versions/0.11/STL/Body/19_Ring_1.stl",
+        "sha256_uncompressed": "87c81bcd6dde0bf05debed67897d2b69f2af25e2aac55d14a43befb6a9708a0a",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_2.stl",
+        "repo_path": "versions/0.11/STL/Body/19_Ring_2.stl",
+        "sha256_uncompressed": "f523e77ecf9053b3b2a0a9617ddff34aa8ee23a9b4e2b94c1b4be6591c804c82",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_3.stl",
+        "repo_path": "versions/0.11/STL/Body/19_Ring_3.stl",
+        "sha256_uncompressed": "4cc3ac0d55b89575133e97398bce00cbb7fed933e3bbc06dbc18eab291c4efaf",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/19_Ring_4.stl",
+        "repo_path": "versions/0.11/STL/Body/19_Ring_4.stl",
+        "sha256_uncompressed": "059a8fd7decf5fdc4f5957ff9e9abdaed8243c9ffa38e5681bae7cb2e40f3806",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_1.stl",
+        "repo_path": "versions/0.11/STL/ESP_254/W254_14_ESP_1.stl",
+        "sha256_uncompressed": "32759d2549a6dc0ec8ca65f63a61af42495f4523ae7b799860e4ff76d44ad2f0",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_2.stl",
+        "repo_path": "versions/0.11/STL/ESP_254/W254_14_ESP_2.stl",
+        "sha256_uncompressed": "7d585e905f7ced84feca3ad21492ce9a68755cf501cf7d507a01fe0ce1b1e6c1",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_3.stl",
+        "repo_path": "versions/0.11/STL/ESP_254/W254_14_ESP_3.stl",
+        "sha256_uncompressed": "838b037b6bcd6360cd2d2f13cc517d6ecfd893ab05d76ff0f56ae982b54aec11",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_4.stl",
+        "repo_path": "versions/0.11/STL/ESP_254/W254_14_ESP_4.stl",
+        "sha256_uncompressed": "4e7dee6784b45ac5540542056f194e4a249fa6e60c0e77870da55d89a907ca70",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_1.stl",
+        "repo_path": "versions/0.11/STL/ESP_280/W280_14_ESP_1.stl",
+        "sha256_uncompressed": "9d654fcce8ab5c976c89d3bd9e5676ce2ebb2e47e97cb07a3ab281c0337036e3",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_2.stl",
+        "repo_path": "versions/0.11/STL/ESP_280/W280_14_ESP_2.stl",
+        "sha256_uncompressed": "ceb2ded2dc1e7d01147b52d70d827bfe0c1d852cee6119402197b10f9d6f1857",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_3.stl",
+        "repo_path": "versions/0.11/STL/ESP_280/W280_14_ESP_3.stl",
+        "sha256_uncompressed": "db56deacd71bb02db0c8a587fdd7f23d92faf8a806db41bf2a8816b9aca8defa",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_4.stl",
+        "repo_path": "versions/0.11/STL/ESP_280/W280_14_ESP_4.stl",
+        "sha256_uncompressed": "74e1229dafe4e3f125efaa4162c6402799d43fa9ceadfda8de2eb01d7dbbc0b6",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.11/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "9820378318a17c850773e8dcc5405d79d3cc075404be818e3e99d55ecb6be6a8",
+        "bytes": 104384
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.11/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Amp.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Amp.stl",
+        "sha256_uncompressed": "9f11ac6c055967cb1112f2ef4043cff1eca77490a513d8f4b7aa19130d6db2b3",
+        "bytes": 155684
+      },
+      {
+        "archive_path": "STL/Samples/Test_Clock.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Clock.stl",
+        "sha256_uncompressed": "91124ffe48d1c0af9319cb26ec1ac5ec075013dd4d1d558a0ccb69dfa704d7aa",
+        "bytes": 120884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Logic.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Logic.stl",
+        "sha256_uncompressed": "3e3832f55cbc73255774b79735040663298a8fe70d0217698e6ffd338ee16b6e",
+        "bytes": 209884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Mic.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Mic.stl",
+        "sha256_uncompressed": "4cbec25f944a68ab1bb6740c2014c2b1c4a00da375beb8f281646dbf7c21272c",
+        "bytes": 148884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Profile.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Profile.stl",
+        "sha256_uncompressed": "f9660495002b75b92848d6f93199abe49f65902b472c35816633fdf1ed39e188",
+        "bytes": 3084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ring.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Ring.stl",
+        "sha256_uncompressed": "009ab33caf87071e9f083a2ab4dc0c83669041f791ba028a3f32f32a5d1e73ad",
+        "bytes": 332284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Skin.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Skin.stl",
+        "sha256_uncompressed": "eb0bf14f14c31c063e5ea3d59c28e2fb59d91b8a837d1c5fcbb39cf551d4a1fc",
+        "bytes": 5484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "97be16ebdc4339cb8183503acb302266ec5201a69c521c9ae3e11f4f6e6ee1c4",
+        "bytes": 7084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "24f93a994009b0f4d16b08a4dc35751df72a105010728a702737759c09ffda76",
+        "bytes": 66684
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "ef2bb4257fe0af5db63429310e618655e8bae06195bedaef97385086baec3a2c",
+        "bytes": 59884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "1f3ca95cd6925102004ba81082c3c73bc7031cbcafe538f3a7294c8f563103a2",
+        "bytes": 122284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "323b1b3b4a6024a5036de72780201066db77ccc7879fb66f5a58acb96c85bea3",
+        "bytes": 200884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Vents.stl",
+        "repo_path": "versions/0.11/STL/Samples/Test_Vents.stl",
+        "sha256_uncompressed": "5a70eb594d14a7a335baf47f254707a4e7fa092cf2f31c61bd5c1206a66f320f",
+        "bytes": 76884
+      },
+      {
+        "archive_path": "Section/01_Floor.stl",
+        "repo_path": "versions/0.11/Section/01_Floor.stl",
+        "sha256_uncompressed": "b812c306b62809e0134d0f6031cf9945d8720876f10bdbecc8c20ee6527cabb9",
+        "bytes": 900584
+      },
+      {
+        "archive_path": "Section/02_Baffle.stl",
+        "repo_path": "versions/0.11/Section/02_Baffle.stl",
+        "sha256_uncompressed": "a706f3db62f3d139147318492519d8deaf1ae1ec551eac6effb4b0f50c3a4aa3",
+        "bytes": 233084
+      },
+      {
+        "archive_path": "Section/03_Chamber.stl",
+        "repo_path": "versions/0.11/Section/03_Chamber.stl",
+        "sha256_uncompressed": "ca28a37ad088c9c30d0dc2c3b60a9c51fc6cf05b8a772564d83a48d0bcd47214",
+        "bytes": 185784
+      },
+      {
+        "archive_path": "Section/04_Wrap.stl",
+        "repo_path": "versions/0.11/Section/04_Wrap.stl",
+        "sha256_uncompressed": "15a9f95518047be3b1436269487c25d4b47c936624b6abe14e432e872f1f96b3",
+        "bytes": 219884
+      },
+      {
+        "archive_path": "Section/06_Lid.stl",
+        "repo_path": "versions/0.11/Section/06_Lid.stl",
+        "sha256_uncompressed": "607e3a13773486044e00e71a841a6e6ae948a989c3f1d94baf2368715cb0365a",
+        "bytes": 477884
+      },
+      {
+        "archive_path": "Section/07_Surface.stl",
+        "repo_path": "versions/0.11/Section/07_Surface.stl",
+        "sha256_uncompressed": "002743d84588d963d2f93dc3522ccb9e8be026072d9f78ffefe81de664c0fc20",
+        "bytes": 1863784
+      },
+      {
+        "archive_path": "Section/08_Diffuser.stl",
+        "repo_path": "versions/0.11/Section/08_Diffuser.stl",
+        "sha256_uncompressed": "a28b0768df9fe05452fe5e8cdf3954329e9e00407ab3171b8e4e80f61924004b",
+        "bytes": 88284
+      },
+      {
+        "archive_path": "Section.py",
+        "repo_path": "versions/0.11/Section.py",
+        "sha256_uncompressed": "267c66afe264da45eaa08a23825acb76d3256b441509e19353f9b4bbf01bdb37",
+        "bytes": 1023
+      },
+      {
+        "archive_path": "Section.step",
+        "repo_path": "versions/0.11/Section.step",
+        "sha256_uncompressed": "075fa323b8d08303d6e90b1dec8e9af79ed0cb9b0f4f69f6d7e98ec9f495c80a",
+        "bytes": 2351552
+      },
+      {
+        "archive_path": "Travel.py",
+        "repo_path": "versions/0.11/Travel.py",
+        "sha256_uncompressed": "aa7c3d82256ab9f36788a3f433313ab442432287890d3309aa5ec7df8c1a0c86",
+        "bytes": 4678
+      },
+      {
+        "archive_path": "buildplates.txt",
+        "repo_path": "versions/0.11/buildplates.txt",
+        "sha256_uncompressed": "e1a336cdc1421608740e1cc7ae675b5f2141112967cbc6a138d9cc95a4940c4c",
+        "bytes": 73
+      },
+      {
+        "archive_path": "poses.json",
+        "repo_path": "versions/0.11/poses.json",
+        "sha256_uncompressed": "7dd5ee51848c0f93a5b2bb7f5d5cbe6a262b57757c07dba6a8dbfe2305ac140d",
+        "bytes": 3441
+      },
+      {
+        "archive_path": "section.txt",
+        "repo_path": "versions/0.11/section.txt",
+        "sha256_uncompressed": "dae290dc94b75087ec80b472529b99bfefcea985453b591daf35e92fe72f9ba1",
+        "bytes": 267
+      },
+      {
+        "archive_path": "tests.txt",
+        "repo_path": "versions/0.11/tests.txt",
+        "sha256_uncompressed": "cb556b28ddc7be28916c56ce54cb658523836e3636e1f12282a6f95023d2ac08",
+        "bytes": 5768
+      },
+      {
+        "archive_path": "travel.txt",
+        "repo_path": "versions/0.11/travel.txt",
+        "sha256_uncompressed": "73f1f116addcfef56abea737d5fbfd713e447ce66b45cd61da3d54eeecb80735",
+        "bytes": 837
+      },
+      {
+        "archive_path": "Views/hero.jpg",
+        "repo_path": "versions/0.11/Views/hero.jpg",
+        "sha256_uncompressed": "85be8760188ccdd36cfa56df6825ab91da9dc77fa19487c42c639472ea7aef0e",
+        "bytes": 630473
+      },
+      {
+        "archive_path": "Views/inside.jpg",
+        "repo_path": "versions/0.11/Views/inside.jpg",
+        "sha256_uncompressed": "93c44094a8d5b817c6a2ce70cc32df6d7e27d0a0edcf77bdb4fd56a9123a17d9",
+        "bytes": 564355
+      },
+      {
+        "archive_path": "Views/parts.jpg",
+        "repo_path": "versions/0.11/Views/parts.jpg",
+        "sha256_uncompressed": "bcdd3bb5bf87316e3324bba2a6666843e3a4f92375ed207ca8ce512cbcfebeba",
+        "bytes": 317566
+      },
+      {
+        "archive_path": "Views/section.jpg",
+        "repo_path": "versions/0.11/Views/section.jpg",
+        "sha256_uncompressed": "c37f5206c5a805f37c47d143a8aabdcae9f98e9bdaadaf0e40ae21a7ed692934",
+        "bytes": 480298
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-0.12.zip",
+    "sha256": "f693fad8c35f068c3d0c4a841fbc9b7f4305071ea5523919bb6b6e97e7429b7d",
+    "bytes": 19417898,
+    "members": [
+      {
+        "archive_path": "3MF/00_Fit.3mf",
+        "repo_path": "versions/0.12/3MF/00_Fit.3mf",
+        "sha256_uncompressed": "a80228ec8eb2dc4889adc37c305e67eac2e7192ceae30373641e07a598150362",
+        "bytes": 534071
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.12/3MF/01_Black.3mf",
+        "sha256_uncompressed": "9b263df42c6c34b8fab3078c3e0d8fa2c73bef1700b95122bd56388ec92c0b86",
+        "bytes": 1388025
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.12/3MF/02_Black.3mf",
+        "sha256_uncompressed": "e010ff3299f0aabdcf3437ee126d33e87b8627f5d1348c77e16ea786f278000f",
+        "bytes": 641256
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.12/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "95eb6e63ab5ea865b03a41b19df7f33347143bdb442bf5aa4287535fb61c8231",
+        "bytes": 36085
+      },
+      {
+        "archive_path": "3MF/04_Black.3mf",
+        "repo_path": "versions/0.12/3MF/04_Black.3mf",
+        "sha256_uncompressed": "9dc3954847c9aba36e8afab4c18a561a82d7901fd04bbc08e38a9e89bb293799",
+        "bytes": 1363596
+      },
+      {
+        "archive_path": "Exploded.step",
+        "repo_path": "versions/0.12/Exploded.step.gz",
+        "sha256_uncompressed": "e24b89f20745824b7a8351be65b2fe48e7ce681886c511d9a1aa00920ccc82f5",
+        "bytes": 12801996
+      },
+      {
+        "archive_path": "Fabric.pdf",
+        "repo_path": "versions/0.12/Fabric.pdf",
+        "sha256_uncompressed": "9cc66d4b46fd103a926ff6e1905be1919ff84027d10bbc9ad0e9fd80c307b695",
+        "bytes": 18969
+      },
+      {
+        "archive_path": "Fabric.svg",
+        "repo_path": "versions/0.12/Fabric.svg",
+        "sha256_uncompressed": "315e1f7d8e249b56e11ff82fd47dc62e109127e746168f4b2255712626c4e561",
+        "bytes": 2545
+      },
+      {
+        "archive_path": "Layout-0.12.step",
+        "repo_path": "versions/0.12/Layout-0.12.step.gz",
+        "sha256_uncompressed": "706f6adb8690e3479175cf21955ea85881bd169d3a67b2b1eb53f1cbaad13665",
+        "bytes": 12991099
+      },
+      {
+        "archive_path": "Minimal-0.12.pdf",
+        "repo_path": "versions/0.12/Minimal-0.12.pdf",
+        "sha256_uncompressed": "017b722395eab8b2d0cd0be396aa9da0473e1d85f0ad9721deee2643dcfcdf5b",
+        "bytes": 1720167
+      },
+      {
+        "archive_path": "Minimal-0.12.step",
+        "repo_path": "versions/0.12/Minimal-0.12.step",
+        "sha256_uncompressed": "1fcbd3cdb79a402b39cac03a1ee4a112e36ae4c8a2bbb7e58f4b2f75899fba13",
+        "bytes": 11788945
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.12/Minimal.py",
+        "sha256_uncompressed": "d7d6771fd1a1a3d67126265da1c4c765ad63d7aa6c2f10bc2810bcd40c25b930",
+        "bytes": 30400
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.12/Plates.py",
+        "sha256_uncompressed": "0d25f481da5eb3db85a17c55372eac790996a1aba783994ffcc260687ad9142c",
+        "bytes": 2425
+      },
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.12/README.txt",
+        "sha256_uncompressed": "ec3211a532f28e6db25b911c4b241282b88c5a19d38a8306fa654bf0e1d25a0d",
+        "bytes": 16885
+      },
+      {
+        "archive_path": "Render.py",
+        "repo_path": "versions/0.12/Render.py",
+        "sha256_uncompressed": "6e62059d146c3cc3ef1afc92990bbc5bd80fb6ab21ae6bd6abdfce16c022bcd4",
+        "bytes": 17879
+      },
+      {
+        "archive_path": "STL/Body/01_LensBase.stl",
+        "repo_path": "versions/0.12/STL/Body/01_LensBase.stl",
+        "sha256_uncompressed": "12ea0f35b29da7866b921b5d3405e60b7fca87276b0096e7926caaf5f72e4c85",
+        "bytes": 1104484
+      },
+      {
+        "archive_path": "STL/Body/02_Baffle.stl",
+        "repo_path": "versions/0.12/STL/Body/02_Baffle.stl",
+        "sha256_uncompressed": "b40d95645481518b9c146d0d98dc79ae865bf5313804f28e2e69d40f923a603a",
+        "bytes": 1213784
+      },
+      {
+        "archive_path": "STL/Body/03_Chamber.stl",
+        "repo_path": "versions/0.12/STL/Body/03_Chamber.stl",
+        "sha256_uncompressed": "9cb1b1fcba43ad3b96d0cafa0b94361880194452b6337ca884c94c12d89aaafb",
+        "bytes": 321384
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.12/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "0064b02251d1149c5a362ffddd3ea0eb78f6798aaa4aec1bfce02cde61c37fde",
+        "bytes": 3717384
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.12/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "4763ac437fc85da69474c9b718f019215e8221522f0f614b74b062369a5e80ff",
+        "bytes": 265984
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.12/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "88aee06dcf3ce0116499734665e2d6dd45d778ec538997ed5a982285ff5c2a9b",
+        "bytes": 715684
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.12/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "109dc3dd51ec1464d005dc0f2e25a6029d002aaf5a35263431d54f42b5be8c09",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.12/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "56fa5f35c38e97948941c33c7fa1b6b49d7dfc264e69e80e0fb54124580fa075",
+        "bytes": 145084
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.12/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/10_Pixel_Holder.stl",
+        "repo_path": "versions/0.12/STL/Body/10_Pixel_Holder.stl",
+        "sha256_uncompressed": "2029ff4e349e69cdeca961a00baa13cc065afd20bb8200ea05148a9117a72b76",
+        "bytes": 126884
+      },
+      {
+        "archive_path": "STL/Body/13_USB_Stop.stl",
+        "repo_path": "versions/0.12/STL/Body/13_USB_Stop.stl",
+        "sha256_uncompressed": "2810a4d09e1d15fc9fb210a19362cd73be049488a661388af031cdd54c92f006",
+        "bytes": 90684
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_1.stl",
+        "repo_path": "versions/0.12/STL/Body/14_ESP_1.stl",
+        "sha256_uncompressed": "7be8c1671c3207ca6722b6b4cc3ae62f8981dba9e3198aa68c929ad3bbf9730f",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_2.stl",
+        "repo_path": "versions/0.12/STL/Body/14_ESP_2.stl",
+        "sha256_uncompressed": "2ce57baeb8b8c4ea2a320ce308e99a1459b905055e26a2667d2218d9cf598b8a",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_3.stl",
+        "repo_path": "versions/0.12/STL/Body/14_ESP_3.stl",
+        "sha256_uncompressed": "e7dbbbf6fa7f84bdab2a7532152ad72680bef7e870661b2e9a53a3ccada096da",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/14_ESP_4.stl",
+        "repo_path": "versions/0.12/STL/Body/14_ESP_4.stl",
+        "sha256_uncompressed": "2ce57baeb8b8c4ea2a320ce308e99a1459b905055e26a2667d2218d9cf598b8a",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_1.stl",
+        "repo_path": "versions/0.12/STL/Body/15_AMP_1.stl",
+        "sha256_uncompressed": "de70637e86e98e75620362942550a9fce02bcc97a4c8f15ee345a1b7fd9c09ff",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_2.stl",
+        "repo_path": "versions/0.12/STL/Body/15_AMP_2.stl",
+        "sha256_uncompressed": "f107e9ecad3b9cc67f47565e331b5946f3a023f961e660e246badb68de731eab",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/15_AMP_3.stl",
+        "repo_path": "versions/0.12/STL/Body/15_AMP_3.stl",
+        "sha256_uncompressed": "022a3700f5ed05e1136fdd727ef45558d1944935ccf14ea3197e17eb46dbb57b",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/16_AUX_1.stl",
+        "repo_path": "versions/0.12/STL/Body/16_AUX_1.stl",
+        "sha256_uncompressed": "fd4e0ee577c07ce75ebd581f78336a9fb80111313fc6f31270c0392917992194",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/16_AUX_2.stl",
+        "repo_path": "versions/0.12/STL/Body/16_AUX_2.stl",
+        "sha256_uncompressed": "4bebbaecb45e053e839ccb192f6441374448efac62a6b13306f61b1c91d739a7",
+        "bytes": 60084
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_1_1.stl",
+        "repo_path": "versions/0.12/STL/Body/17_Touch_1_1.stl",
+        "sha256_uncompressed": "18bde8dbc60fb861fa760f4e2e9a73d4f7053f30a8ae2fe86faf35f474529dae",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_1_2.stl",
+        "repo_path": "versions/0.12/STL/Body/17_Touch_1_2.stl",
+        "sha256_uncompressed": "10018bd4772bd4b927663ee56ab727e9a91b7f2dc39564ae52f598c56914a435",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_2_1.stl",
+        "repo_path": "versions/0.12/STL/Body/17_Touch_2_1.stl",
+        "sha256_uncompressed": "2b961e8b9a872ed8e1442257d61098fc4fdc50b061e215ecf3d91dc0957047c7",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/17_Touch_2_2.stl",
+        "repo_path": "versions/0.12/STL/Body/17_Touch_2_2.stl",
+        "sha256_uncompressed": "61b7c18e39b4291c574eef122add3099e381c6f236055be4727bd8cb652a7528",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_1_1.stl",
+        "repo_path": "versions/0.12/STL/Body/18_Mic_1_1.stl",
+        "sha256_uncompressed": "b69aece0a6a623ef4314689a47fd1acfc90768d100d7fc4eed289f95350e6416",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_1_2.stl",
+        "repo_path": "versions/0.12/STL/Body/18_Mic_1_2.stl",
+        "sha256_uncompressed": "0f3b6c190aff2d56e6a8949e35384b14b1bdbd96a94f68870bb9c18f7611df64",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_2_1.stl",
+        "repo_path": "versions/0.12/STL/Body/18_Mic_2_1.stl",
+        "sha256_uncompressed": "b69aece0a6a623ef4314689a47fd1acfc90768d100d7fc4eed289f95350e6416",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/18_Mic_2_2.stl",
+        "repo_path": "versions/0.12/STL/Body/18_Mic_2_2.stl",
+        "sha256_uncompressed": "0f3b6c190aff2d56e6a8949e35384b14b1bdbd96a94f68870bb9c18f7611df64",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Body/20_ESP_Cradle.stl",
+        "repo_path": "versions/0.12/STL/Body/20_ESP_Cradle.stl",
+        "sha256_uncompressed": "812554aabc8b9b83cf8819018e7763bf0b763e8347de1dd211204aaf861791ed",
+        "bytes": 276784
+      },
+      {
+        "archive_path": "STL/Body/22_Clock_Mask.stl",
+        "repo_path": "versions/0.12/STL/Body/22_Clock_Mask.stl",
+        "sha256_uncompressed": "c01b01016415c252b07facc6638930e0fdb0cccfecf5dc39c58622b5d3b32afb",
+        "bytes": 4084
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_1.stl",
+        "repo_path": "versions/0.12/STL/ESP_254/W254_14_ESP_1.stl",
+        "sha256_uncompressed": "036652c4c3f69fbad05e9364914d871d104671e2f2e93754473849a750652182",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_2.stl",
+        "repo_path": "versions/0.12/STL/ESP_254/W254_14_ESP_2.stl",
+        "sha256_uncompressed": "2cecbe4e908ac9eed63a88a37f97af22af7c053309d54a3e4c0e0ebb7940b832",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_3.stl",
+        "repo_path": "versions/0.12/STL/ESP_254/W254_14_ESP_3.stl",
+        "sha256_uncompressed": "ef084582ab03ce0c9fec4a2dc963c7d72c37f4e83bdcd9b2ddb3cf91b8226182",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_254/W254_14_ESP_4.stl",
+        "repo_path": "versions/0.12/STL/ESP_254/W254_14_ESP_4.stl",
+        "sha256_uncompressed": "02d36c9189b385db0fded255914e6be6116dc452dbffa54faa6b658b865a3eb4",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_1.stl",
+        "repo_path": "versions/0.12/STL/ESP_280/W280_14_ESP_1.stl",
+        "sha256_uncompressed": "fbaa16c157d3d05853a768e8a7585761e5d4f1aaddc514e8db1e2fdc06906538",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_2.stl",
+        "repo_path": "versions/0.12/STL/ESP_280/W280_14_ESP_2.stl",
+        "sha256_uncompressed": "b0ef6a0ab5ce1f47ef990c44b8d612d5f12f2eba6552eb8ba9dca747622ec144",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_3.stl",
+        "repo_path": "versions/0.12/STL/ESP_280/W280_14_ESP_3.stl",
+        "sha256_uncompressed": "437d81f62711c6b3fa0b77a79077e89e6aaf4bcdd3bdf2d47ce7b469bcc29237",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/ESP_280/W280_14_ESP_4.stl",
+        "repo_path": "versions/0.12/STL/ESP_280/W280_14_ESP_4.stl",
+        "sha256_uncompressed": "58d341aee2b607ca1ea70316c1edfcfba13f0e8e70bc3c9b4dd26cb8372d6e57",
+        "bytes": 60884
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.12/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "9820378318a17c850773e8dcc5405d79d3cc075404be818e3e99d55ecb6be6a8",
+        "bytes": 104384
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.12/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Amp.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Amp.stl",
+        "sha256_uncompressed": "2a415334dfc1abbdd2c3f68cf69ad5da61c8fc65a0f3e4c66a5bf66a81b615f8",
+        "bytes": 155884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Clock.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Clock.stl",
+        "sha256_uncompressed": "91124ffe48d1c0af9319cb26ec1ac5ec075013dd4d1d558a0ccb69dfa704d7aa",
+        "bytes": 120884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Lens_Gap.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Lens_Gap.stl",
+        "sha256_uncompressed": "52a0fbbde04461dd28fc2dfd2def2170498d81502919b5077158aed494cd2197",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Logic.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Logic.stl",
+        "sha256_uncompressed": "2bb86e6f9b6e1dc30913f8b2f4847b2fcd67ec81e0d784068448aac20995c9b5",
+        "bytes": 211484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Mic.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Mic.stl",
+        "sha256_uncompressed": "c188a0b499787c93873389f9c64ac99397359fb1766b5b9cfaae679dc2581fd5",
+        "bytes": 150484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Optic.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Optic.stl",
+        "sha256_uncompressed": "ee0fb7b92a5871bc165df8fe33ab0c7f803d11567d335cfcca9366ccc69a6764",
+        "bytes": 148084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Profile.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Profile.stl",
+        "sha256_uncompressed": "43fee03fb1894bf1cca13f2034bdd789b748b23b55363f966417e6f708aced79",
+        "bytes": 3084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Skin.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Skin.stl",
+        "sha256_uncompressed": "eb0bf14f14c31c063e5ea3d59c28e2fb59d91b8a837d1c5fcbb39cf551d4a1fc",
+        "bytes": 5484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "97be16ebdc4339cb8183503acb302266ec5201a69c521c9ae3e11f4f6e6ee1c4",
+        "bytes": 7084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "503e19d118b04282754d1ae3fbe327e07fd66b31ed2f1fe4bbc678b30876206b",
+        "bytes": 66684
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "ef2bb4257fe0af5db63429310e618655e8bae06195bedaef97385086baec3a2c",
+        "bytes": 59884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "1f3ca95cd6925102004ba81082c3c73bc7031cbcafe538f3a7294c8f563103a2",
+        "bytes": 122284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "323b1b3b4a6024a5036de72780201066db77ccc7879fb66f5a58acb96c85bea3",
+        "bytes": 200884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Vents.stl",
+        "repo_path": "versions/0.12/STL/Samples/Test_Vents.stl",
+        "sha256_uncompressed": "2ea365dd4e0e43ef8fcdfa9e9ea02a46c4b8a83c12612c4542c9b5b362382e34",
+        "bytes": 359484
+      },
+      {
+        "archive_path": "Section/01_LensBase.stl",
+        "repo_path": "versions/0.12/Section/01_LensBase.stl",
+        "sha256_uncompressed": "a43e38d4b7b58defc63d71a8b3a1ebcd4172c9547ba65619606ae44c1859076f",
+        "bytes": 559584
+      },
+      {
+        "archive_path": "Section/02_Baffle.stl",
+        "repo_path": "versions/0.12/Section/02_Baffle.stl",
+        "sha256_uncompressed": "9f2fe386bb4e431067e699230cc4c9491dc0441a0d3d3e3e3fc5955bbb839447",
+        "bytes": 620684
+      },
+      {
+        "archive_path": "Section/03_Chamber.stl",
+        "repo_path": "versions/0.12/Section/03_Chamber.stl",
+        "sha256_uncompressed": "46278e8e3538421375872f0b33959c3053b680e4ac80a528b72eca69942ab8ec",
+        "bytes": 178284
+      },
+      {
+        "archive_path": "Section/04_Wrap.stl",
+        "repo_path": "versions/0.12/Section/04_Wrap.stl",
+        "sha256_uncompressed": "44115232f04ddc1617854ab430d97d1b164f6030c226416e60aea1ec2674aca5",
+        "bytes": 1516484
+      },
+      {
+        "archive_path": "Section/06_Lid.stl",
+        "repo_path": "versions/0.12/Section/06_Lid.stl",
+        "sha256_uncompressed": "00937e56f204e9cce7365eb37b7bada8ed3cee0f5c0f97291095774fb82ea19b",
+        "bytes": 359684
+      },
+      {
+        "archive_path": "Section/07_Surface.stl",
+        "repo_path": "versions/0.12/Section/07_Surface.stl",
+        "sha256_uncompressed": "002743d84588d963d2f93dc3522ccb9e8be026072d9f78ffefe81de664c0fc20",
+        "bytes": 1863784
+      },
+      {
+        "archive_path": "Section/08_Diffuser.stl",
+        "repo_path": "versions/0.12/Section/08_Diffuser.stl",
+        "sha256_uncompressed": "ce7e2bf7a8135a7178875aa8e08aec195325363cb00b3c8f518c58b4f59089a8",
+        "bytes": 73284
+      },
+      {
+        "archive_path": "Section/10_Pixel_Holder.stl",
+        "repo_path": "versions/0.12/Section/10_Pixel_Holder.stl",
+        "sha256_uncompressed": "4cc0d7796ade886e7f56bd59a59ced772d2fc9c74c7693d01b3b39288aea594f",
+        "bytes": 66484
+      },
+      {
+        "archive_path": "Section/20_ESP_Cradle.stl",
+        "repo_path": "versions/0.12/Section/20_ESP_Cradle.stl",
+        "sha256_uncompressed": "2ec6941c0f06244fbcd7d9b5e85b9f08fb03bfe42068f1b04f918fe92713369b",
+        "bytes": 139284
+      },
+      {
+        "archive_path": "Section.py",
+        "repo_path": "versions/0.12/Section.py",
+        "sha256_uncompressed": "2827b49855af301f2543ff9fd4811dfd05312d392bab0600d55c38da57a78b13",
+        "bytes": 1033
+      },
+      {
+        "archive_path": "Section.step",
+        "repo_path": "versions/0.12/Section.step",
+        "sha256_uncompressed": "8dfb30fc4cdded483bc0a99647b56685c7a15f64ccd4ba4d9a0e064f57c46b4e",
+        "bytes": 4992799
+      },
+      {
+        "archive_path": "Travel.py",
+        "repo_path": "versions/0.12/Travel.py",
+        "sha256_uncompressed": "66fdf4c91ae5683e59a645c317df050917a0b4858f0a7c4dce2dff9b74fcc1e3",
+        "bytes": 3606
+      },
+      {
+        "archive_path": "buildplates.txt",
+        "repo_path": "versions/0.12/buildplates.txt",
+        "sha256_uncompressed": "368149e42cbe2c71f4f76cdd99e7afbc851ac7de2d4b5c0725e7ab98886f77e5",
+        "bytes": 69
+      },
+      {
+        "archive_path": "poses.json",
+        "repo_path": "versions/0.12/poses.json",
+        "sha256_uncompressed": "4c55e71bbc000785548956045a5db79acc8ee6ba9948e0241e56d72bd0ae007d",
+        "bytes": 3664
+      },
+      {
+        "archive_path": "section.txt",
+        "repo_path": "versions/0.12/section.txt",
+        "sha256_uncompressed": "1493f43047dc79fac411e78cbf3bdde06350060e9f649fa5691d89633a807091",
+        "bytes": 267
+      },
+      {
+        "archive_path": "tests.txt",
+        "repo_path": "versions/0.12/tests.txt",
+        "sha256_uncompressed": "10c08ca9cf6fce96982b4bad5e916547ad59a02e41ce2e152db7b26b35ea9e4b",
+        "bytes": 5504
+      },
+      {
+        "archive_path": "travel.txt",
+        "repo_path": "versions/0.12/travel.txt",
+        "sha256_uncompressed": "59abbece63a1c93811d44babf3839d468fac841e2fb2ba954be86ed7b1ef303e",
+        "bytes": 769
+      },
+      {
+        "archive_path": "Views/hero.jpg",
+        "repo_path": "versions/0.12/Views/hero.jpg",
+        "sha256_uncompressed": "25ce28c1c0e9edc1c0fc4a32bcdfe78eb4a9dd051332e2e759bf1ef456ac36eb",
+        "bytes": 455862
+      },
+      {
+        "archive_path": "Views/inside.jpg",
+        "repo_path": "versions/0.12/Views/inside.jpg",
+        "sha256_uncompressed": "808edd21db8a596c75c33510cdd9b21c3089be3fbd34b3c2c8808258449acff7",
+        "bytes": 406163
+      },
+      {
+        "archive_path": "Views/parts.jpg",
+        "repo_path": "versions/0.12/Views/parts.jpg",
+        "sha256_uncompressed": "7c2d7425853989a3c4d4a7e55cf08de8413c1f6a2f039ba000a6ec7353bf6a07",
+        "bytes": 253546
+      },
+      {
+        "archive_path": "Views/section.jpg",
+        "repo_path": "versions/0.12/Views/section.jpg",
+        "sha256_uncompressed": "9e456b4d33010c7c368420c398c698cf1308d87bc4ecc4cf1a45a8aa24d8b4b5",
+        "bytes": 479907
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-01.zip",
+    "sha256": "f5ed06e85c70d184182a26a7dc3dbd3bc42a65140a0d3b7c9f166f8efbb7dd10",
+    "bytes": 534657,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.01/README.txt",
+        "sha256_uncompressed": "4d3ce6179799965129fe7c7f250e978804c41c22e3ef6e9c2d3f9ce5030097a4",
+        "bytes": 6551
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.01/Minimal.py",
+        "sha256_uncompressed": "16647754b938e7dac5789315ab14ce8a28080078de9fb0dcf143e3f825ff87af",
+        "bytes": 2711
+      },
+      {
+        "archive_path": "Minimal.step",
+        "repo_path": "versions/0.01/Minimal.step",
+        "sha256_uncompressed": "2613c56e890b66431ec07d669b05ffff45d45e99ffbdebb62222fe679c53fd75",
+        "bytes": 227373
+      },
+      {
+        "archive_path": "STL/Test_speaker.stl",
+        "repo_path": "versions/0.01/STL/Test_speaker.stl",
+        "sha256_uncompressed": "910e38b26c96144c639710b3236a6dc7d8e2fa85648fdc596bf2e4e148d06c18",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/04_Lid.stl",
+        "repo_path": "versions/0.01/STL/04_Lid.stl",
+        "sha256_uncompressed": "7c1c9a5dbd0fd4b5415d3a9facd26b08087974fafa9feb8c26db0986b3a732cc",
+        "bytes": 782084
+      },
+      {
+        "archive_path": "STL/06_Bezel.stl",
+        "repo_path": "versions/0.01/STL/06_Bezel.stl",
+        "sha256_uncompressed": "b560e7837a35b717145a083c1277a5fd24e1094dcf771ee24e80af8bb492cd5b",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/Test_ports.stl",
+        "repo_path": "versions/0.01/STL/Test_ports.stl",
+        "sha256_uncompressed": "552e674f7c763dfc150752bfbf2b5dc76816a38e686bf336c617348aacc0437c",
+        "bytes": 3684
+      },
+      {
+        "archive_path": "STL/03_Electronics.stl",
+        "repo_path": "versions/0.01/STL/03_Electronics.stl",
+        "sha256_uncompressed": "d293e4232cdab89c274622b27002858b52b75e488cec2027dcd4cf4026a0e318",
+        "bytes": 101684
+      },
+      {
+        "archive_path": "STL/01_Chamber.stl",
+        "repo_path": "versions/0.01/STL/01_Chamber.stl",
+        "sha256_uncompressed": "0969c0c8998d1d73b8d2ee1ce9f9ac1dcca96c2acd587d01e3a4f4bbbd9054f7",
+        "bytes": 726884
+      },
+      {
+        "archive_path": "STL/05_Mask.stl",
+        "repo_path": "versions/0.01/STL/05_Mask.stl",
+        "sha256_uncompressed": "c273b47badf3680d238b90043507b86f9d3345160e15c0db7022200549b62123",
+        "bytes": 95084
+      },
+      {
+        "archive_path": "STL/02_Collar.stl",
+        "repo_path": "versions/0.01/STL/02_Collar.stl",
+        "sha256_uncompressed": "ab302534032a1d6e15ecc68dcc4f4a2b6fe72b6ceb22cf6cc3414ccbd225e99b",
+        "bytes": 63284
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-02.zip",
+    "sha256": "716c7c49d8179e2b064a5eb83fea697e3a65d1299cf730fb5e2ca77dcea1edd8",
+    "bytes": 566174,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.02/README.txt",
+        "sha256_uncompressed": "e225bc5b3126ca4531a40ec63af94b6c90e7ae8615657d1b563be78f47ca1740",
+        "bytes": 7287
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.02/Minimal.py",
+        "sha256_uncompressed": "7719e92af870b823c1e4e11933198bf502988b3d6f4f62610a5bf471f1a5a154",
+        "bytes": 2805
+      },
+      {
+        "archive_path": "Minimal.step",
+        "repo_path": "versions/0.02/Minimal.step",
+        "sha256_uncompressed": "b0ad38dadb79ccf6cca7744ca8c61e4a844b9160482a811a08490debcb2e5df3",
+        "bytes": 298814
+      },
+      {
+        "archive_path": "STL/Test_speaker.stl",
+        "repo_path": "versions/0.02/STL/Test_speaker.stl",
+        "sha256_uncompressed": "910e38b26c96144c639710b3236a6dc7d8e2fa85648fdc596bf2e4e148d06c18",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/04_Lid.stl",
+        "repo_path": "versions/0.02/STL/04_Lid.stl",
+        "sha256_uncompressed": "87590685b251a6c6926f0516faad1fb4db939dee9875d645ea2d577da4bcf9a0",
+        "bytes": 794884
+      },
+      {
+        "archive_path": "STL/06_Bezel.stl",
+        "repo_path": "versions/0.02/STL/06_Bezel.stl",
+        "sha256_uncompressed": "9f0321478cd8bc0f067c697c5ec9da308f79f4c87535d381b99f9f9eda617b11",
+        "bytes": 126884
+      },
+      {
+        "archive_path": "STL/Test_ports.stl",
+        "repo_path": "versions/0.02/STL/Test_ports.stl",
+        "sha256_uncompressed": "552e674f7c763dfc150752bfbf2b5dc76816a38e686bf336c617348aacc0437c",
+        "bytes": 3684
+      },
+      {
+        "archive_path": "STL/03_Electronics.stl",
+        "repo_path": "versions/0.02/STL/03_Electronics.stl",
+        "sha256_uncompressed": "d293e4232cdab89c274622b27002858b52b75e488cec2027dcd4cf4026a0e318",
+        "bytes": 101684
+      },
+      {
+        "archive_path": "STL/01_Chamber.stl",
+        "repo_path": "versions/0.02/STL/01_Chamber.stl",
+        "sha256_uncompressed": "0969c0c8998d1d73b8d2ee1ce9f9ac1dcca96c2acd587d01e3a4f4bbbd9054f7",
+        "bytes": 726884
+      },
+      {
+        "archive_path": "STL/Test_LED.stl",
+        "repo_path": "versions/0.02/STL/Test_LED.stl",
+        "sha256_uncompressed": "922a362569c9e0a702de587db6125685b97793e66fc8d4c4ced2692c626b96b2",
+        "bytes": 76084
+      },
+      {
+        "archive_path": "STL/05_Mask.stl",
+        "repo_path": "versions/0.02/STL/05_Mask.stl",
+        "sha256_uncompressed": "73c11558968f50bad56166fba9bbe16d0fd23bafd4013998595388bec2529594",
+        "bytes": 31484
+      },
+      {
+        "archive_path": "STL/02_Collar.stl",
+        "repo_path": "versions/0.02/STL/02_Collar.stl",
+        "sha256_uncompressed": "ab302534032a1d6e15ecc68dcc4f4a2b6fe72b6ceb22cf6cc3414ccbd225e99b",
+        "bytes": 63284
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-03.zip",
+    "sha256": "44d7f50007abaee826a4b51cb7f6c754eff1a29545d8287366c5aeb90d6cd402",
+    "bytes": 3423468,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.03/README.txt",
+        "sha256_uncompressed": "7f1f76ae29c5d65d8d27eeefef9958f9576c3e951db573f0124151ed4850df4b",
+        "bytes": 8160
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.03/Minimal.py",
+        "sha256_uncompressed": "d61ee8cd31c75e79e8e0c96a5cdecffd4f22b3c0d0deeef6145ef278eeeea6f2",
+        "bytes": 4591
+      },
+      {
+        "archive_path": "Minimal.step",
+        "repo_path": "versions/0.03/Minimal.step",
+        "sha256_uncompressed": "6850bedc41603cf124ca909817deb57869db3ecf04dbfeaea916a82cc5d20c4e",
+        "bytes": 1009251
+      },
+      {
+        "archive_path": "Fabric.pdf",
+        "repo_path": "versions/0.03/Fabric.pdf",
+        "sha256_uncompressed": "4f2940421155b9e7e30479112678e6499e24a3a9a90c58cf842376af7573579a",
+        "bytes": 15316
+      },
+      {
+        "archive_path": "Fabric.svg",
+        "repo_path": "versions/0.03/Fabric.svg",
+        "sha256_uncompressed": "718acc8d4dc7280b3728f4d33e5031c8f3aa0d102c4fba49bcf5c2af425de74c",
+        "bytes": 1246
+      },
+      {
+        "archive_path": "STL/Test_speaker.stl",
+        "repo_path": "versions/0.03/STL/Test_speaker.stl",
+        "sha256_uncompressed": "910e38b26c96144c639710b3236a6dc7d8e2fa85648fdc596bf2e4e148d06c18",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/04_Lid.stl",
+        "repo_path": "versions/0.03/STL/04_Lid.stl",
+        "sha256_uncompressed": "f9e71d31beb3335602c33772dbc225eb0a8b5283426990dd9b0b3af159221651",
+        "bytes": 914484
+      },
+      {
+        "archive_path": "STL/06_Bezel.stl",
+        "repo_path": "versions/0.03/STL/06_Bezel.stl",
+        "sha256_uncompressed": "d5eff27993097f679ac84238271be2b11f730c08e30cf512d4860eb5ac16fb84",
+        "bytes": 222284
+      },
+      {
+        "archive_path": "STL/05_Keys.stl",
+        "repo_path": "versions/0.03/STL/05_Keys.stl",
+        "sha256_uncompressed": "724ebb638217dca237769ae808b478d2ce5960592f3e8afe434fdabea3285971",
+        "bytes": 68484
+      },
+      {
+        "archive_path": "STL/11_Clip.stl",
+        "repo_path": "versions/0.03/STL/11_Clip.stl",
+        "sha256_uncompressed": "e0704e80f7dac931dcc135febd704da5612d9964fab9cd340654e98734211bc8",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/Test_fit.stl",
+        "repo_path": "versions/0.03/STL/Test_fit.stl",
+        "sha256_uncompressed": "1f216ab421f9a1eab4cd144e24a3240855153548e7a620613c5cf6105e08c5ec",
+        "bytes": 55284
+      },
+      {
+        "archive_path": "STL/Test_ports.stl",
+        "repo_path": "versions/0.03/STL/Test_ports.stl",
+        "sha256_uncompressed": "552e674f7c763dfc150752bfbf2b5dc76816a38e686bf336c617348aacc0437c",
+        "bytes": 3684
+      },
+      {
+        "archive_path": "STL/03_Electronics.stl",
+        "repo_path": "versions/0.03/STL/03_Electronics.stl",
+        "sha256_uncompressed": "d9ce3459e175712af9e3067138a09fe35068e1a965433c6c4c2849142940d217",
+        "bytes": 667484
+      },
+      {
+        "archive_path": "STL/12_Clip.stl",
+        "repo_path": "versions/0.03/STL/12_Clip.stl",
+        "sha256_uncompressed": "4e68a752a6dd62a9a0f44c69d7f2d52168d295cfc019d91de4524f0e325861c5",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/01_Chamber.stl",
+        "repo_path": "versions/0.03/STL/01_Chamber.stl",
+        "sha256_uncompressed": "f8cec195ff62c590c346ea8555ea7fd28ce3008028349adcf8735d4cc7eff081",
+        "bytes": 1242084
+      },
+      {
+        "archive_path": "STL/Test_screw.stl",
+        "repo_path": "versions/0.03/STL/Test_screw.stl",
+        "sha256_uncompressed": "4bb46aa2479a40c5dade5d56024c5e9153a435484415ce849702273226fdf269",
+        "bytes": 32284
+      },
+      {
+        "archive_path": "STL/02_Fabric.stl",
+        "repo_path": "versions/0.03/STL/02_Fabric.stl",
+        "sha256_uncompressed": "09ee0f58cebc464ca4bf5c74a6691593880ca695fcfee8f73bba5df55f4e843d",
+        "bytes": 66084
+      },
+      {
+        "archive_path": "STL/13_Clip.stl",
+        "repo_path": "versions/0.03/STL/13_Clip.stl",
+        "sha256_uncompressed": "d3b9eed0e6f80f0e13c1b1ccc5e23d7cdd084a57576550cee18533317521b9d6",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/Test_LED.stl",
+        "repo_path": "versions/0.03/STL/Test_LED.stl",
+        "sha256_uncompressed": "922a362569c9e0a702de587db6125685b97793e66fc8d4c4ced2692c626b96b2",
+        "bytes": 76084
+      },
+      {
+        "archive_path": "STL/10_Clip.stl",
+        "repo_path": "versions/0.03/STL/10_Clip.stl",
+        "sha256_uncompressed": "06d2e15330fdd3925000b3e87c5e0ef49ba249fdcbc64bbcb363f12d70c002c6",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "Minimal-03-CAD.png",
+        "repo_path": "versions/0.03/Minimal-03-CAD.png",
+        "sha256_uncompressed": "0a4fea79219516cf01189bfbd5b0f9463f6edce166d98b0ad34706ff4019bc53",
+        "bytes": 2367201
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-04.zip",
+    "sha256": "bc5f0c001767043294f1cb6d85cbfdbf0d097a2e68762c8a9dc046609927d2e4",
+    "bytes": 4333997,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.04/README.txt",
+        "sha256_uncompressed": "c05fa71905d505a20a3cb33f30c79ee7dc72f4e7ca7e30ec20e0285ad85242a8",
+        "bytes": 9980
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.04/Minimal.py",
+        "sha256_uncompressed": "14ef3245a1d03c5d30860039d5a9d098a7144da9e14cae6eaed464b487c73d7d",
+        "bytes": 4672
+      },
+      {
+        "archive_path": "Minimal.step",
+        "repo_path": "versions/0.04/Minimal.step",
+        "sha256_uncompressed": "e436d809d75fdc3e7d530296b60187d4fcf7533ec068b2a108a5a258feb50d7c",
+        "bytes": 2706023
+      },
+      {
+        "archive_path": "Fabric.pdf",
+        "repo_path": "versions/0.04/Fabric.pdf",
+        "sha256_uncompressed": "1e5d2444eafc7431f019f093f1660c210c14b7fc9d521d39f71af61d76cea91f",
+        "bytes": 15507
+      },
+      {
+        "archive_path": "Fabric.svg",
+        "repo_path": "versions/0.04/Fabric.svg",
+        "sha256_uncompressed": "6f1b08e4bc290e37d78d0e631db66b3b6a01ae82c79af0971c7ed1ac42a10a54",
+        "bytes": 1245
+      },
+      {
+        "archive_path": "STL/08_Dot.stl",
+        "repo_path": "versions/0.04/STL/08_Dot.stl",
+        "sha256_uncompressed": "e17f0badf34a1914195b41740ba43a95104f72ded76f49e2577b1c922700b085",
+        "bytes": 31484
+      },
+      {
+        "archive_path": "STL/Test_speaker.stl",
+        "repo_path": "versions/0.04/STL/Test_speaker.stl",
+        "sha256_uncompressed": "910e38b26c96144c639710b3236a6dc7d8e2fa85648fdc596bf2e4e148d06c18",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/04_Lid.stl",
+        "repo_path": "versions/0.04/STL/04_Lid.stl",
+        "sha256_uncompressed": "2e7a0e56fbaa93dce4f89bd7e388c8d0e9633d712156e6ab416f74107f5422ec",
+        "bytes": 1026684
+      },
+      {
+        "archive_path": "STL/05_Keys.stl",
+        "repo_path": "versions/0.04/STL/05_Keys.stl",
+        "sha256_uncompressed": "22f6c56be693a5f34763fcaf4730c1cc23d12197fb4e3d8bc728655e4bb028d9",
+        "bytes": 3155684
+      },
+      {
+        "archive_path": "STL/11_Clip.stl",
+        "repo_path": "versions/0.04/STL/11_Clip.stl",
+        "sha256_uncompressed": "e0704e80f7dac931dcc135febd704da5612d9964fab9cd340654e98734211bc8",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/Test_fit.stl",
+        "repo_path": "versions/0.04/STL/Test_fit.stl",
+        "sha256_uncompressed": "1f216ab421f9a1eab4cd144e24a3240855153548e7a620613c5cf6105e08c5ec",
+        "bytes": 55284
+      },
+      {
+        "archive_path": "STL/Test_ports.stl",
+        "repo_path": "versions/0.04/STL/Test_ports.stl",
+        "sha256_uncompressed": "552e674f7c763dfc150752bfbf2b5dc76816a38e686bf336c617348aacc0437c",
+        "bytes": 3684
+      },
+      {
+        "archive_path": "STL/03_Electronics.stl",
+        "repo_path": "versions/0.04/STL/03_Electronics.stl",
+        "sha256_uncompressed": "c05520ac36123e2511e5a61d1a1103e9cc9f61f4e6753c039c55ec8a2f14f4e8",
+        "bytes": 659584
+      },
+      {
+        "archive_path": "STL/12_Clip.stl",
+        "repo_path": "versions/0.04/STL/12_Clip.stl",
+        "sha256_uncompressed": "4e68a752a6dd62a9a0f44c69d7f2d52168d295cfc019d91de4524f0e325861c5",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/01_Chamber.stl",
+        "repo_path": "versions/0.04/STL/01_Chamber.stl",
+        "sha256_uncompressed": "ea15e91e94a566ef7f09d6257bfb6d0e725ac1d423e0aa63b68a77cd49da301e",
+        "bytes": 1273884
+      },
+      {
+        "archive_path": "STL/Test_screw.stl",
+        "repo_path": "versions/0.04/STL/Test_screw.stl",
+        "sha256_uncompressed": "4bb46aa2479a40c5dade5d56024c5e9153a435484415ce849702273226fdf269",
+        "bytes": 32284
+      },
+      {
+        "archive_path": "STL/02_Fabric.stl",
+        "repo_path": "versions/0.04/STL/02_Fabric.stl",
+        "sha256_uncompressed": "ca57d768996bc11a68515986c5971e6179574de04e73fff5d018bc6fb2f6f234",
+        "bytes": 66084
+      },
+      {
+        "archive_path": "STL/07_Lens.stl",
+        "repo_path": "versions/0.04/STL/07_Lens.stl",
+        "sha256_uncompressed": "5d7837b422f31545b22c078216fedbcb69b92ebb47570cc37892776a46abc1cf",
+        "bytes": 63084
+      },
+      {
+        "archive_path": "STL/13_Clip.stl",
+        "repo_path": "versions/0.04/STL/13_Clip.stl",
+        "sha256_uncompressed": "d3b9eed0e6f80f0e13c1b1ccc5e23d7cdd084a57576550cee18533317521b9d6",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/Test_key.stl",
+        "repo_path": "versions/0.04/STL/Test_key.stl",
+        "sha256_uncompressed": "1b1e2873d3effa72e3a8a153337c84d970b9bd3516024005a948bc05ce85239d",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/10_Clip.stl",
+        "repo_path": "versions/0.04/STL/10_Clip.stl",
+        "sha256_uncompressed": "06d2e15330fdd3925000b3e87c5e0ef49ba249fdcbc64bbcb363f12d70c002c6",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "Minimal-04-CAD.png",
+        "repo_path": "versions/0.04/Minimal-04-CAD.png",
+        "sha256_uncompressed": "c5cb7e95c3d2f51c9ac8f521feec3e55c41039d911afde192b1df7705cf0b48d",
+        "bytes": 2184951
+      },
+      {
+        "archive_path": "log.txt",
+        "repo_path": "versions/0.04/log.txt",
+        "sha256_uncompressed": "a8c3b0f6a4fae63425dbdc3251446939bfccfac4d7b1f1652fcb5a7d605f6419",
+        "bytes": 611
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-05.zip",
+    "sha256": "4196e505100ab29f2d5163acac3de334983f0801c4404314a39aeeffd8d479a9",
+    "bytes": 10493510,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.05/README.txt",
+        "sha256_uncompressed": "ee96b294348f98c5aa91c2aabf82a437a24e78c8bd83380e85f0101c3096fdf0",
+        "bytes": 10306
+      },
+      {
+        "archive_path": "STL/08_Dot.stl",
+        "repo_path": "versions/0.05/STL/08_Dot.stl",
+        "sha256_uncompressed": "39223858ba1e4e23957161465a143350aa1c795eed87a3876bf7c1a536b8dbfe",
+        "bytes": 32284
+      },
+      {
+        "archive_path": "STL/Test_slide.stl",
+        "repo_path": "versions/0.05/STL/Test_slide.stl",
+        "sha256_uncompressed": "6a51c4e294b781efec124d9b8a072d851e5ddaa0a36b9d0c483f60c7546df5cf",
+        "bytes": 5884
+      },
+      {
+        "archive_path": "STL/Test_speaker.stl",
+        "repo_path": "versions/0.05/STL/Test_speaker.stl",
+        "sha256_uncompressed": "910e38b26c96144c639710b3236a6dc7d8e2fa85648fdc596bf2e4e148d06c18",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/04_Lid.stl",
+        "repo_path": "versions/0.05/STL/04_Lid.stl",
+        "sha256_uncompressed": "33f4190f1d3ca56ca4abf8764c0dbbdfd53a7f75ebc60628b1556e80c54c28fb",
+        "bytes": 1121684
+      },
+      {
+        "archive_path": "STL/09_TPU.stl",
+        "repo_path": "versions/0.05/STL/09_TPU.stl",
+        "sha256_uncompressed": "3e30af5f8b41494f03859a03604e17fac7007a4e4b1e6bfc0cbbd12ab97c4890",
+        "bytes": 2717684
+      },
+      {
+        "archive_path": "STL/05_Keys.stl",
+        "repo_path": "versions/0.05/STL/05_Keys.stl",
+        "sha256_uncompressed": "22f6c56be693a5f34763fcaf4730c1cc23d12197fb4e3d8bc728655e4bb028d9",
+        "bytes": 3155684
+      },
+      {
+        "archive_path": "STL/11_Clip.stl",
+        "repo_path": "versions/0.05/STL/11_Clip.stl",
+        "sha256_uncompressed": "e0704e80f7dac931dcc135febd704da5612d9964fab9cd340654e98734211bc8",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/Test_fit.stl",
+        "repo_path": "versions/0.05/STL/Test_fit.stl",
+        "sha256_uncompressed": "4532edb4f05c83260d412f04590f801b3adf57cbd6b55e498361eebd53593646",
+        "bytes": 58484
+      },
+      {
+        "archive_path": "STL/Test_ports.stl",
+        "repo_path": "versions/0.05/STL/Test_ports.stl",
+        "sha256_uncompressed": "ffab47454e843f5892639cc170a1abaa819dceea6c2398282d695f31f4c9b0c4",
+        "bytes": 65284
+      },
+      {
+        "archive_path": "STL/Test_rails.stl",
+        "repo_path": "versions/0.05/STL/Test_rails.stl",
+        "sha256_uncompressed": "4d38698902c4b0363309276103b7c890504335ec5f94df1e0fa01835ddf242a7",
+        "bytes": 5484
+      },
+      {
+        "archive_path": "STL/03_Electronics.stl",
+        "repo_path": "versions/0.05/STL/03_Electronics.stl",
+        "sha256_uncompressed": "1403c776f3ff71eb0be1eb7528ba4d436db3ccb64affd24be95378e5171da397",
+        "bytes": 713984
+      },
+      {
+        "archive_path": "STL/12_Clip.stl",
+        "repo_path": "versions/0.05/STL/12_Clip.stl",
+        "sha256_uncompressed": "4e68a752a6dd62a9a0f44c69d7f2d52168d295cfc019d91de4524f0e325861c5",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/01_Chamber.stl",
+        "repo_path": "versions/0.05/STL/01_Chamber.stl",
+        "sha256_uncompressed": "982cd067da5eae08055d2524a268f0b5554bfcba03c7035447dc5efc4f4601d6",
+        "bytes": 1271684
+      },
+      {
+        "archive_path": "STL/Test_screw.stl",
+        "repo_path": "versions/0.05/STL/Test_screw.stl",
+        "sha256_uncompressed": "4bb46aa2479a40c5dade5d56024c5e9153a435484415ce849702273226fdf269",
+        "bytes": 32284
+      },
+      {
+        "archive_path": "STL/02_Fabric.stl",
+        "repo_path": "versions/0.05/STL/02_Fabric.stl",
+        "sha256_uncompressed": "8b2bff238dde3f09b8a65c0de1e0c95ddc8aa16d18b0bf9ac65f36235974d39e",
+        "bytes": 69284
+      },
+      {
+        "archive_path": "STL/07_Lens.stl",
+        "repo_path": "versions/0.05/STL/07_Lens.stl",
+        "sha256_uncompressed": "5d7837b422f31545b22c078216fedbcb69b92ebb47570cc37892776a46abc1cf",
+        "bytes": 63084
+      },
+      {
+        "archive_path": "STL/13_Clip.stl",
+        "repo_path": "versions/0.05/STL/13_Clip.stl",
+        "sha256_uncompressed": "d3b9eed0e6f80f0e13c1b1ccc5e23d7cdd084a57576550cee18533317521b9d6",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "STL/Test_key.stl",
+        "repo_path": "versions/0.05/STL/Test_key.stl",
+        "sha256_uncompressed": "1b1e2873d3effa72e3a8a153337c84d970b9bd3516024005a948bc05ce85239d",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/06_Rear.stl",
+        "repo_path": "versions/0.05/STL/06_Rear.stl",
+        "sha256_uncompressed": "50bea2b230222159ddaf2d350b31c9e16fdff3924dd338ccdbe69394ec2f834f",
+        "bytes": 71084
+      },
+      {
+        "archive_path": "STL/10_Clip.stl",
+        "repo_path": "versions/0.05/STL/10_Clip.stl",
+        "sha256_uncompressed": "06d2e15330fdd3925000b3e87c5e0ef49ba249fdcbc64bbcb363f12d70c002c6",
+        "bytes": 32484
+      },
+      {
+        "archive_path": "Minimal.step",
+        "repo_path": "versions/0.05/Minimal.step",
+        "sha256_uncompressed": "f6f985337fa9cb945118c625d03f26eaaef371f184f36c3610915db7329399a3",
+        "bytes": 3034637
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.05/Minimal.py",
+        "sha256_uncompressed": "927ebc17020c9711600ad20afc65cb31e9ed2ba85357b08441ef67ab47e3f40a",
+        "bytes": 6791
+      },
+      {
+        "archive_path": "Fabric.pdf",
+        "repo_path": "versions/0.05/Fabric.pdf",
+        "sha256_uncompressed": "b6251f0f0780d799d39869a925b427d90285394daf7176d68e08e4c5f9b55714",
+        "bytes": 17375
+      },
+      {
+        "archive_path": "Fabric.svg",
+        "repo_path": "versions/0.05/Fabric.svg",
+        "sha256_uncompressed": "46f1d3a92b464e4ebdf4528a0a1516ee62ae82798df7a1452d050990b808aff5",
+        "bytes": 2036
+      },
+      {
+        "archive_path": "Assembly.png",
+        "repo_path": "versions/0.05/Assembly.png",
+        "sha256_uncompressed": "7513874420c4f8a651390b787dbadda2381d66db4308a5fff47e9c3d58b43971",
+        "bytes": 3792817
+      },
+      {
+        "archive_path": "Minimal-05.png",
+        "repo_path": "versions/0.05/Minimal-05.png",
+        "sha256_uncompressed": "4cf1df93b0e564440e05e3291607fa44de2e1d7a15f72315d96210d5969c6bf5",
+        "bytes": 3674611
+      },
+      {
+        "archive_path": "checks.txt",
+        "repo_path": "versions/0.05/checks.txt",
+        "sha256_uncompressed": "06c71258b278533dc84dc46141cf545fecc8021f5e0797aa8f361893e5f9e1af",
+        "bytes": 812
+      },
+      {
+        "archive_path": "poses.json",
+        "repo_path": "versions/0.05/poses.json",
+        "sha256_uncompressed": "a3495d984732f7a507490d76dc69fff009fbe9b8de3af5f43232692c95d153ab",
+        "bytes": 456
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-06.zip",
+    "sha256": "e2cf941b1d6efa6d32ea94d7895ea48895fb49ac47d321d1d1ac420ccaf9cdcc",
+    "bytes": 12258621,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.06/README.txt",
+        "sha256_uncompressed": "f8b1e428fb487db01d6ae1f211605b0db70e28fdc56da1cc740c0b7b53dc6596",
+        "bytes": 13554
+      },
+      {
+        "archive_path": "Minimal-06.step",
+        "repo_path": "versions/0.06/Minimal-06.step",
+        "sha256_uncompressed": "618168d9f71ae5faf6e4ccd8eb9165e6d298095f64068bbc2f85b73ff2f49d40",
+        "bytes": 4061010
+      },
+      {
+        "archive_path": "Layout-06.step",
+        "repo_path": "versions/0.06/Layout-06.step",
+        "sha256_uncompressed": "6b3434778766bb6e631a13dc9ac38f7e415efedfaf61740cf0a7d20d0f441f6a",
+        "bytes": 4246934
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.06/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Body/01_Floor.stl",
+        "repo_path": "versions/0.06/STL/Body/01_Floor.stl",
+        "sha256_uncompressed": "80a8133f12908c36f58271f460be704701f14f8d05acccc974ec329bda2210d2",
+        "bytes": 1155984
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.06/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "0eea97334fc1f16a09696eb5e5e66708c05e5699b67a68b968acf7ddf00ef5da",
+        "bytes": 143184
+      },
+      {
+        "archive_path": "STL/Body/11_Clamp.stl",
+        "repo_path": "versions/0.06/STL/Body/11_Clamp.stl",
+        "sha256_uncompressed": "8acb016597b300ba127ffbf02995b6d94a84a7bf77e5f8c402f119d4cfb2f623",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.06/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "9d5411daacebe4141f9b241270f9ca33f578d1e2ab42477f249dcbd33179a72a",
+        "bytes": 569484
+      },
+      {
+        "archive_path": "STL/Body/03_Hatch.stl",
+        "repo_path": "versions/0.06/STL/Body/03_Hatch.stl",
+        "sha256_uncompressed": "16b6ad66a2b366676ec3379e461da4da4c5f4684dfdb3d10d8419d9d4cc4bf99",
+        "bytes": 149684
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.06/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/02_SideBox.stl",
+        "repo_path": "versions/0.06/STL/Body/02_SideBox.stl",
+        "sha256_uncompressed": "1424106b84472528bb36fb5550f7c236b72f227304ef6e0532a3427ad6437a9f",
+        "bytes": 433684
+      },
+      {
+        "archive_path": "STL/Body/10_Clamp.stl",
+        "repo_path": "versions/0.06/STL/Body/10_Clamp.stl",
+        "sha256_uncompressed": "01dd2ffb8ac4f30842e3d079ef2943bcdb9abb1c5dc81e528ce56dd43495a387",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.06/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "9e06f215483d0d991c9faeb6a58ce6f236fa7431101ae5edd72e69ff15855a84",
+        "bytes": 427284
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.06/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "27d311ca34216f06b554564a0b730816dfdb40ad1965757d3f3359bde8660f3c",
+        "bytes": 59084
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.06/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "0c39674a2fa3ffc54f5ea8f78222fb8961c27edbb7ee3a87f978807eea7d6efe",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "1fb88e2f099564d3c4ede853b44aa2c1c15b36f113ddd7706ab5c6b0e8334c3d",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "9b4b18ecd1da3ca25c6448f5d03618decfef09fda951341051a0993c72fe1698",
+        "bytes": 30284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "670fedbb76a8fb62ccecca0388b8e6f8b730894ca98906f0e342cf97b7a066e5",
+        "bytes": 59284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "198ce9821d605ef3e8e3cb3090f727c4900d5731ef895c437588dffb5eb364ea",
+        "bytes": 78084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "f4207a08ef0545f05f260e70c4b886288d662abd167badf6ddda8a8b769d4a6f",
+        "bytes": 7884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.06/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.06/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "e8b6f6ab3890dfb51f781c3a73606fba3d2db807ffd55ac489aa378acf6dc8cd",
+        "bytes": 105184
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.06/3MF/02_Black.3mf",
+        "sha256_uncompressed": "2391fdda799d28636148549d28b17bb350374fca717fc8b557ab20e5b9a1faa6",
+        "bytes": 1269772
+      },
+      {
+        "archive_path": "3MF/00_Samples.3mf",
+        "repo_path": "versions/0.06/3MF/00_Samples.3mf",
+        "sha256_uncompressed": "8e54c53106290c945dcd58c5f6b8cd81b2466d24719a9f3a072231e2011533da",
+        "bytes": 60431
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.06/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "cc821a23c5d28a645fc45bf1d07c079a313bcc14482f22ba0893bbea2c38f4c9",
+        "bytes": 15045
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.06/3MF/01_Black.3mf",
+        "sha256_uncompressed": "0df3ed09f700d3875bf7a8315dc708395f61480b01dd1496573f9ebc01d30a4e",
+        "bytes": 565118
+      },
+      {
+        "archive_path": "Fabric-06.pdf",
+        "repo_path": "versions/0.06/Fabric-06.pdf",
+        "sha256_uncompressed": "6bfea5d0f10eec83e93480a35999943da7137e4130456a54fb7971ca3d841ffc",
+        "bytes": 18124
+      },
+      {
+        "archive_path": "Fabric-06.svg",
+        "repo_path": "versions/0.06/Fabric-06.svg",
+        "sha256_uncompressed": "ba6019a9b887f7877a498e7dc9d291610692e71c38dbffa380caeb69285a8b4f",
+        "bytes": 2536
+      },
+      {
+        "archive_path": "Minimal-06-Parts.png",
+        "repo_path": "versions/0.06/Minimal-06-Parts.png",
+        "sha256_uncompressed": "8dc26ec2227d131da41e85a79d01beb4adc7e91a8b6b9858770240c09a43ba61",
+        "bytes": 3315147
+      },
+      {
+        "archive_path": "Minimal-06.png",
+        "repo_path": "versions/0.06/Minimal-06.png",
+        "sha256_uncompressed": "279be50f6c8628f33eef3a2a55d98cd8fcfe6448545400c804ed73d31a2325f6",
+        "bytes": 3853940
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.06/Minimal.py",
+        "sha256_uncompressed": "2052271e64dd6d5d97a98edf3acb90c1fc5ec897c9a60bbbcd945e909f395b85",
+        "bytes": 9985
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.06/Plates.py",
+        "sha256_uncompressed": "bc82591fc755f37f3144354a651ed63b6a766855d1d7522ded9d5752398de464",
+        "bytes": 1736
+      },
+      {
+        "archive_path": "final_checks.txt",
+        "repo_path": "versions/0.06/final_checks.txt",
+        "sha256_uncompressed": "27166e6573915a40179cddcc929b50b184905f72863e1a71a01c277cac1bc61a",
+        "bytes": 1815
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-07.zip",
+    "sha256": "4f2b58e91d834050072aea2767a8d5d7d348fc9a0c1180d31ae9b82540025d9a",
+    "bytes": 9993624,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.07/README.txt",
+        "sha256_uncompressed": "6fb2addb0bfe77154f662bb22464e3c480e989ba09dfbc74ebed6804a5ca75a3",
+        "bytes": 16410
+      },
+      {
+        "archive_path": "Minimal-07.step",
+        "repo_path": "versions/0.07/Minimal-07.step",
+        "sha256_uncompressed": "0c0ed25d2e424f3427137510619ce5410b22f0315e74aaebef0cf378dc5c2e63",
+        "bytes": 4051265
+      },
+      {
+        "archive_path": "Layout-07.step",
+        "repo_path": "versions/0.07/Layout-07.step",
+        "sha256_uncompressed": "eb01c6e9e7a7a802eb35ce61bbd54222e01fab4eb6d21b784055eaec605613b4",
+        "bytes": 4261658
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.07/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Body/01_Floor.stl",
+        "repo_path": "versions/0.07/STL/Body/01_Floor.stl",
+        "sha256_uncompressed": "4da0d9dc5e0df2cbea037ad8879c1155eb0e7666c0867dd8dac94ad68aea4684",
+        "bytes": 1155484
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.07/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "0eea97334fc1f16a09696eb5e5e66708c05e5699b67a68b968acf7ddf00ef5da",
+        "bytes": 143184
+      },
+      {
+        "archive_path": "STL/Body/11_Clamp.stl",
+        "repo_path": "versions/0.07/STL/Body/11_Clamp.stl",
+        "sha256_uncompressed": "8acb016597b300ba127ffbf02995b6d94a84a7bf77e5f8c402f119d4cfb2f623",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.07/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "9d5411daacebe4141f9b241270f9ca33f578d1e2ab42477f249dcbd33179a72a",
+        "bytes": 569484
+      },
+      {
+        "archive_path": "STL/Body/03_Hatch.stl",
+        "repo_path": "versions/0.07/STL/Body/03_Hatch.stl",
+        "sha256_uncompressed": "16b6ad66a2b366676ec3379e461da4da4c5f4684dfdb3d10d8419d9d4cc4bf99",
+        "bytes": 149684
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.07/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/02_SideBox.stl",
+        "repo_path": "versions/0.07/STL/Body/02_SideBox.stl",
+        "sha256_uncompressed": "1424106b84472528bb36fb5550f7c236b72f227304ef6e0532a3427ad6437a9f",
+        "bytes": 433684
+      },
+      {
+        "archive_path": "STL/Body/10_Clamp.stl",
+        "repo_path": "versions/0.07/STL/Body/10_Clamp.stl",
+        "sha256_uncompressed": "01dd2ffb8ac4f30842e3d079ef2943bcdb9abb1c5dc81e528ce56dd43495a387",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.07/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "101ff50d74ae92d6de8dd0f353651c9f1a6b6238223cb3d56ed19c17fd71cb86",
+        "bytes": 422484
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.07/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "27d311ca34216f06b554564a0b730816dfdb40ad1965757d3f3359bde8660f3c",
+        "bytes": 59084
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.07/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "0c39674a2fa3ffc54f5ea8f78222fb8961c27edbb7ee3a87f978807eea7d6efe",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "ead1abd98fa147016b02e68b3e3f30edfad607ad74ea7ae6b5227561042ec8af",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Mic.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Mic.stl",
+        "sha256_uncompressed": "39258c55a7b57c8c0ce5b10b709e697a0853b77b0172a9922533f015be208924",
+        "bytes": 63284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "9b4b18ecd1da3ca25c6448f5d03618decfef09fda951341051a0993c72fe1698",
+        "bytes": 30284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "670fedbb76a8fb62ccecca0388b8e6f8b730894ca98906f0e342cf97b7a066e5",
+        "bytes": 59284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "198ce9821d605ef3e8e3cb3090f727c4900d5731ef895c437588dffb5eb364ea",
+        "bytes": 78084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Clock.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Clock.stl",
+        "sha256_uncompressed": "09f72b18c31e35d6c6300dd6894075fdc637973ca897c9d2452625d7c3d232de",
+        "bytes": 3884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "f4207a08ef0545f05f260e70c4b886288d662abd167badf6ddda8a8b769d4a6f",
+        "bytes": 7884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.07/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.07/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "e8b6f6ab3890dfb51f781c3a73606fba3d2db807ffd55ac489aa378acf6dc8cd",
+        "bytes": 105184
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.07/3MF/02_Black.3mf",
+        "sha256_uncompressed": "3d2a632fb9fc90e249a529b9f3d0f431a730b3a084dbed2debca194240ede2b2",
+        "bytes": 1269776
+      },
+      {
+        "archive_path": "3MF/00_Samples.3mf",
+        "repo_path": "versions/0.07/3MF/00_Samples.3mf",
+        "sha256_uncompressed": "d3dc4862a10e3a2a9551265b285b81fb7b943ef789725398f2b2cf15c9c182e2",
+        "bytes": 76018
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.07/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "b07430ad60631ca5a95bdf6540055ceae8a40e766f7bbd5ad76e02cd648da213",
+        "bytes": 15043
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.07/3MF/01_Black.3mf",
+        "sha256_uncompressed": "0aaab3605496b8e89890b9a1f0e388eab07521ecaf46a7809a96ad67bce4bffc",
+        "bytes": 566180
+      },
+      {
+        "archive_path": "Fabric-07.pdf",
+        "repo_path": "versions/0.07/Fabric-07.pdf",
+        "sha256_uncompressed": "e031fede9ea7b5223fba787594159fe00851c376f9050250895c1bd339fbc5d9",
+        "bytes": 18127
+      },
+      {
+        "archive_path": "Fabric-07.svg",
+        "repo_path": "versions/0.07/Fabric-07.svg",
+        "sha256_uncompressed": "6480fffdb9e827564b78b3f5c9d806915c85a17f77803590d5dd700f1b1b4282",
+        "bytes": 2536
+      },
+      {
+        "archive_path": "Minimal-07-Layout.png",
+        "repo_path": "versions/0.07/Minimal-07-Layout.png",
+        "sha256_uncompressed": "f07f4353c9b2974fc2455e7f1b509c364bf8de8a83df4e8f86ca10e55fd1eadc",
+        "bytes": 4864230
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.07/Minimal.py",
+        "sha256_uncompressed": "12da47ee31c05fa95f380e072140f31887ff7659a2022789d06f794729fe9df9",
+        "bytes": 10949
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.07/Plates.py",
+        "sha256_uncompressed": "1fc0cb8a8463eaaed37b79aa5b8f86dfc17f17e34926b7e96a230e8ef7f740d3",
+        "bytes": 1778
+      },
+      {
+        "archive_path": "tests.txt",
+        "repo_path": "versions/0.07/tests.txt",
+        "sha256_uncompressed": "a19e0efe8f630ce6a17661e133bc57ecc5505f469be440231031aa1d5843a8f3",
+        "bytes": 1967
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-08.zip",
+    "sha256": "fe1e7cfc18bedc205fc140bd197dd454728d0eb7a2263e805ed36fd303eff7d2",
+    "bytes": 10055761,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.08/README.txt",
+        "sha256_uncompressed": "e0ff9349b6da61ea7f851a90443c1519d06422ea649def97f802395bff43c49e",
+        "bytes": 19304
+      },
+      {
+        "archive_path": "Minimal-08.step",
+        "repo_path": "versions/0.08/Minimal-08.step",
+        "sha256_uncompressed": "5e4e247404c9c336f3875de2a18882e505bd2078338efce7720079c04f083d7a",
+        "bytes": 4068895
+      },
+      {
+        "archive_path": "Layout-08.step",
+        "repo_path": "versions/0.08/Layout-08.step",
+        "sha256_uncompressed": "f5982cfe219aff5b1064d4533f987c60b567a911ac29c8d505df3dc36aba2fe1",
+        "bytes": 4279324
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.08/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Body/01_Floor.stl",
+        "repo_path": "versions/0.08/STL/Body/01_Floor.stl",
+        "sha256_uncompressed": "4da0d9dc5e0df2cbea037ad8879c1155eb0e7666c0867dd8dac94ad68aea4684",
+        "bytes": 1155484
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.08/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "b6ab34c6d55aeffc40ba6c436e7dcbe804f5862b29b67df4b8d4a5ed22338876",
+        "bytes": 142384
+      },
+      {
+        "archive_path": "STL/Body/11_Clamp.stl",
+        "repo_path": "versions/0.08/STL/Body/11_Clamp.stl",
+        "sha256_uncompressed": "8acb016597b300ba127ffbf02995b6d94a84a7bf77e5f8c402f119d4cfb2f623",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.08/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "9d5411daacebe4141f9b241270f9ca33f578d1e2ab42477f249dcbd33179a72a",
+        "bytes": 569484
+      },
+      {
+        "archive_path": "STL/Body/03_Hatch.stl",
+        "repo_path": "versions/0.08/STL/Body/03_Hatch.stl",
+        "sha256_uncompressed": "16b6ad66a2b366676ec3379e461da4da4c5f4684dfdb3d10d8419d9d4cc4bf99",
+        "bytes": 149684
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.08/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/02_SideBox.stl",
+        "repo_path": "versions/0.08/STL/Body/02_SideBox.stl",
+        "sha256_uncompressed": "1424106b84472528bb36fb5550f7c236b72f227304ef6e0532a3427ad6437a9f",
+        "bytes": 433684
+      },
+      {
+        "archive_path": "STL/Body/10_Clamp.stl",
+        "repo_path": "versions/0.08/STL/Body/10_Clamp.stl",
+        "sha256_uncompressed": "01dd2ffb8ac4f30842e3d079ef2943bcdb9abb1c5dc81e528ce56dd43495a387",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.08/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "121484d960ad9e1a3effd49d1b9c659bd932bf4ef157771924243da18bdedfd7",
+        "bytes": 437084
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.08/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "27d311ca34216f06b554564a0b730816dfdb40ad1965757d3f3359bde8660f3c",
+        "bytes": 59084
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.08/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "109dc3dd51ec1464d005dc0f2e25a6029d002aaf5a35263431d54f42b5be8c09",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "ead1abd98fa147016b02e68b3e3f30edfad607ad74ea7ae6b5227561042ec8af",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Mic.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Mic.stl",
+        "sha256_uncompressed": "0271ec3a626a3fad27c0963cba6e5287932ea606a4636ddafe1db3dde0ce7e5d",
+        "bytes": 70584
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "9b4b18ecd1da3ca25c6448f5d03618decfef09fda951341051a0993c72fe1698",
+        "bytes": 30284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "670fedbb76a8fb62ccecca0388b8e6f8b730894ca98906f0e342cf97b7a066e5",
+        "bytes": 59284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "012f8709c5a7707e3f89e833b68db76e666708ac40a1e3d90f80f3c9c4d055a9",
+        "bytes": 77284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Clock.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Clock.stl",
+        "sha256_uncompressed": "09f72b18c31e35d6c6300dd6894075fdc637973ca897c9d2452625d7c3d232de",
+        "bytes": 3884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Skin.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Skin.stl",
+        "sha256_uncompressed": "eb0bf14f14c31c063e5ea3d59c28e2fb59d91b8a837d1c5fcbb39cf551d4a1fc",
+        "bytes": 5484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "97be16ebdc4339cb8183503acb302266ec5201a69c521c9ae3e11f4f6e6ee1c4",
+        "bytes": 7084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.08/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.08/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "9820378318a17c850773e8dcc5405d79d3cc075404be818e3e99d55ecb6be6a8",
+        "bytes": 104384
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.08/3MF/02_Black.3mf",
+        "sha256_uncompressed": "5981dcc07aae4e04e5d1925ffdc7e0fd49b6ec2cc9f2bb7b580e4e8d663238bb",
+        "bytes": 1271092
+      },
+      {
+        "archive_path": "3MF/00_Samples.3mf",
+        "repo_path": "versions/0.08/3MF/00_Samples.3mf",
+        "sha256_uncompressed": "55f96160a08fc41846ca39e4a96fc9854f74ea3751f4dce649921f82a5ef24c6",
+        "bytes": 79496
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.08/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "8c6cd2b45c40721fc649c670781d3ec763350447b60f5a5ae7b5200c359940d5",
+        "bytes": 15048
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.08/3MF/01_Black.3mf",
+        "sha256_uncompressed": "c1a31901303f30a7692071d403270a538cd0fe616e7da252afe128fe84bbe24c",
+        "bytes": 566168
+      },
+      {
+        "archive_path": "Fabric-08.pdf",
+        "repo_path": "versions/0.08/Fabric-08.pdf",
+        "sha256_uncompressed": "0d809bcecfe43d557f40942fe75d2576e58b9d10b2da575ddf38973a376ab46e",
+        "bytes": 18397
+      },
+      {
+        "archive_path": "Fabric-08.svg",
+        "repo_path": "versions/0.08/Fabric-08.svg",
+        "sha256_uncompressed": "f664eb2f1d3e64ae5022b94c3c857841dcdf05520d052693cb479b227d19cf19",
+        "bytes": 2532
+      },
+      {
+        "archive_path": "Minimal-08-Layout.png",
+        "repo_path": "versions/0.08/Minimal-08-Layout.png",
+        "sha256_uncompressed": "487c8914abcc2a012f87aa9898676804dc1ca96988f87ecfeec732942bd2a648",
+        "bytes": 4861997
+      },
+      {
+        "archive_path": "Contact-08.png",
+        "repo_path": "versions/0.08/Contact-08.png",
+        "sha256_uncompressed": "3ed47af7eb29b682ce1674988e82678f9912c860dc19600653f6d811c9166948",
+        "bytes": 34575
+      },
+      {
+        "archive_path": "Contact-08.svg",
+        "repo_path": "versions/0.08/Contact-08.svg",
+        "sha256_uncompressed": "1139e8b166ea36f9dcc0ebba18dbc6433dc2ab3381932149f9b6afd8ca179599",
+        "bytes": 8188
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.08/Minimal.py",
+        "sha256_uncompressed": "d9a4efd933fdb3d3ac21d29aaf45ca4819960346a392a0805529cb712994e972",
+        "bytes": 11921
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.08/Plates.py",
+        "sha256_uncompressed": "22ba1955e2aa6810905206ea1552261a05e248babc01574ba27e2bc0e003db68",
+        "bytes": 1800
+      },
+      {
+        "archive_path": "tests.txt",
+        "repo_path": "versions/0.08/tests.txt",
+        "sha256_uncompressed": "98106a16c1f7facff034a10f008bdd0f018954c3488506395b93567e5c2d3241",
+        "bytes": 2112
+      }
+    ]
+  },
+  {
+    "filename": "Minimal-09.zip",
+    "sha256": "ab8085c23db0a0a287fdae15ad58e7acb328e118c5532d416465ca429cfda9e2",
+    "bytes": 8422629,
+    "members": [
+      {
+        "archive_path": "README.txt",
+        "repo_path": "versions/0.09/README.txt",
+        "sha256_uncompressed": "00493e677040de93edb85da3f0423fbefaa85f5d2e2bd0669831fca7bdfaf90e",
+        "bytes": 21247
+      },
+      {
+        "archive_path": "Minimal-09.step",
+        "repo_path": "versions/0.09/Minimal-09.step",
+        "sha256_uncompressed": "b551224aca82c7a60c61ca005c827f2931b53b0e41e12d0046080ae982a61ebe",
+        "bytes": 4090452
+      },
+      {
+        "archive_path": "Layout-09.step",
+        "repo_path": "versions/0.09/Layout-09.step",
+        "sha256_uncompressed": "756a615c43767c7824b333774735cb9a98702f879eac700961020a817ddcf9ca",
+        "bytes": 4601054
+      },
+      {
+        "archive_path": "STL/Option_Tab/12_Tab.stl",
+        "repo_path": "versions/0.09/STL/Option_Tab/12_Tab.stl",
+        "sha256_uncompressed": "2bfae5b9c4b010e4dd7dc8495b6da3f4c0f8d60053b81442590f986159b5d735",
+        "bytes": 61284
+      },
+      {
+        "archive_path": "STL/Body/01_Floor.stl",
+        "repo_path": "versions/0.09/STL/Body/01_Floor.stl",
+        "sha256_uncompressed": "ca416a0a3f41a87435dfa18084f618c6da59375ddddc27cae6ec95266f185b75",
+        "bytes": 1392284
+      },
+      {
+        "archive_path": "STL/Body/05_Spine.stl",
+        "repo_path": "versions/0.09/STL/Body/05_Spine.stl",
+        "sha256_uncompressed": "b6ab34c6d55aeffc40ba6c436e7dcbe804f5862b29b67df4b8d4a5ed22338876",
+        "bytes": 142384
+      },
+      {
+        "archive_path": "STL/Body/11_Clamp.stl",
+        "repo_path": "versions/0.09/STL/Body/11_Clamp.stl",
+        "sha256_uncompressed": "8acb016597b300ba127ffbf02995b6d94a84a7bf77e5f8c402f119d4cfb2f623",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/04_Wrap.stl",
+        "repo_path": "versions/0.09/STL/Body/04_Wrap.stl",
+        "sha256_uncompressed": "9d5411daacebe4141f9b241270f9ca33f578d1e2ab42477f249dcbd33179a72a",
+        "bytes": 569484
+      },
+      {
+        "archive_path": "STL/Body/03_Hatch.stl",
+        "repo_path": "versions/0.09/STL/Body/03_Hatch.stl",
+        "sha256_uncompressed": "16b6ad66a2b366676ec3379e461da4da4c5f4684dfdb3d10d8419d9d4cc4bf99",
+        "bytes": 149684
+      },
+      {
+        "archive_path": "STL/Body/09_Inlay.stl",
+        "repo_path": "versions/0.09/STL/Body/09_Inlay.stl",
+        "sha256_uncompressed": "b15a51330e9579a755dbd4cef1d7e5fd872e066c5761273386d2264ba50aec11",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/02_SideBox.stl",
+        "repo_path": "versions/0.09/STL/Body/02_SideBox.stl",
+        "sha256_uncompressed": "1424106b84472528bb36fb5550f7c236b72f227304ef6e0532a3427ad6437a9f",
+        "bytes": 433684
+      },
+      {
+        "archive_path": "STL/Body/10_Clamp.stl",
+        "repo_path": "versions/0.09/STL/Body/10_Clamp.stl",
+        "sha256_uncompressed": "01dd2ffb8ac4f30842e3d079ef2943bcdb9abb1c5dc81e528ce56dd43495a387",
+        "bytes": 30484
+      },
+      {
+        "archive_path": "STL/Body/06_Lid.stl",
+        "repo_path": "versions/0.09/STL/Body/06_Lid.stl",
+        "sha256_uncompressed": "121484d960ad9e1a3effd49d1b9c659bd932bf4ef157771924243da18bdedfd7",
+        "bytes": 437084
+      },
+      {
+        "archive_path": "STL/Body/08_Diffuser.stl",
+        "repo_path": "versions/0.09/STL/Body/08_Diffuser.stl",
+        "sha256_uncompressed": "27d311ca34216f06b554564a0b730816dfdb40ad1965757d3f3359bde8660f3c",
+        "bytes": 59084
+      },
+      {
+        "archive_path": "STL/Body/07_Surface.stl",
+        "repo_path": "versions/0.09/STL/Body/07_Surface.stl",
+        "sha256_uncompressed": "109dc3dd51ec1464d005dc0f2e25a6029d002aaf5a35263431d54f42b5be8c09",
+        "bytes": 3716884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Touch.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Touch.stl",
+        "sha256_uncompressed": "ead1abd98fa147016b02e68b3e3f30edfad607ad74ea7ae6b5227561042ec8af",
+        "bytes": 1484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Mic.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Mic.stl",
+        "sha256_uncompressed": "0271ec3a626a3fad27c0963cba6e5287932ea606a4636ddafe1db3dde0ce7e5d",
+        "bytes": 70584
+      },
+      {
+        "archive_path": "STL/Samples/Test_Ports.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Ports.stl",
+        "sha256_uncompressed": "4ec94c9971813d60dba66534682d54776f3b719c7d878186e0141f626a5878c4",
+        "bytes": 60284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Threads.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Threads.stl",
+        "sha256_uncompressed": "9b4b18ecd1da3ca25c6448f5d03618decfef09fda951341051a0993c72fe1698",
+        "bytes": 30284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Speaker.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Speaker.stl",
+        "sha256_uncompressed": "670fedbb76a8fb62ccecca0388b8e6f8b730894ca98906f0e342cf97b7a066e5",
+        "bytes": 59284
+      },
+      {
+        "archive_path": "STL/Samples/Test_USB.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_USB.stl",
+        "sha256_uncompressed": "012f8709c5a7707e3f89e833b68db76e666708ac40a1e3d90f80f3c9c4d055a9",
+        "bytes": 77284
+      },
+      {
+        "archive_path": "STL/Samples/Test_Clock.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Clock.stl",
+        "sha256_uncompressed": "91124ffe48d1c0af9319cb26ec1ac5ec075013dd4d1d558a0ccb69dfa704d7aa",
+        "bytes": 120884
+      },
+      {
+        "archive_path": "STL/Samples/Test_Skin.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Skin.stl",
+        "sha256_uncompressed": "eb0bf14f14c31c063e5ea3d59c28e2fb59d91b8a837d1c5fcbb39cf551d4a1fc",
+        "bytes": 5484
+      },
+      {
+        "archive_path": "STL/Samples/Test_Slide.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Slide.stl",
+        "sha256_uncompressed": "97be16ebdc4339cb8183503acb302266ec5201a69c521c9ae3e11f4f6e6ee1c4",
+        "bytes": 7084
+      },
+      {
+        "archive_path": "STL/Samples/Test_Rail.stl",
+        "repo_path": "versions/0.09/STL/Samples/Test_Rail.stl",
+        "sha256_uncompressed": "de5de9fc3d190ae8e9bcbfea9461a9c7771e11781a8db52865760809e11887bb",
+        "bytes": 5084
+      },
+      {
+        "archive_path": "STL/Option_M16/05B_Round_M16.stl",
+        "repo_path": "versions/0.09/STL/Option_M16/05B_Round_M16.stl",
+        "sha256_uncompressed": "9820378318a17c850773e8dcc5405d79d3cc075404be818e3e99d55ecb6be6a8",
+        "bytes": 104384
+      },
+      {
+        "archive_path": "3MF/02_Black.3mf",
+        "repo_path": "versions/0.09/3MF/02_Black.3mf",
+        "sha256_uncompressed": "136f9cb7facb7b42460207d8277d68006a7a781dc17bd0ac8cbe566ad7091761",
+        "bytes": 1271102
+      },
+      {
+        "archive_path": "3MF/00_Samples.3mf",
+        "repo_path": "versions/0.09/3MF/00_Samples.3mf",
+        "sha256_uncompressed": "d7dfa95aa6ea78e5763135b5d6582a09975e4595962c913ac4dd545cad18d96c",
+        "bytes": 106885
+      },
+      {
+        "archive_path": "3MF/03_Opal.3mf",
+        "repo_path": "versions/0.09/3MF/03_Opal.3mf",
+        "sha256_uncompressed": "25aadb59a1f4a7dd3c2889efacad5bfc49566f3365c5b6a0e5c6601b0b8fc608",
+        "bytes": 15047
+      },
+      {
+        "archive_path": "3MF/01_Black.3mf",
+        "repo_path": "versions/0.09/3MF/01_Black.3mf",
+        "sha256_uncompressed": "a94d75ea1d903c0cf48f37c4bd7cc64b1ea4b4efeb09f07dbd92a8ca83e6a8c4",
+        "bytes": 625271
+      },
+      {
+        "archive_path": "Fabric-08.pdf",
+        "repo_path": "versions/0.09/Fabric-08.pdf",
+        "sha256_uncompressed": "0d809bcecfe43d557f40942fe75d2576e58b9d10b2da575ddf38973a376ab46e",
+        "bytes": 18397
+      },
+      {
+        "archive_path": "Fabric-08.svg",
+        "repo_path": "versions/0.09/Fabric-08.svg",
+        "sha256_uncompressed": "f664eb2f1d3e64ae5022b94c3c857841dcdf05520d052693cb479b227d19cf19",
+        "bytes": 2532
+      },
+      {
+        "archive_path": "Minimal-09-Clock.png",
+        "repo_path": "versions/0.09/Minimal-09-Clock.png",
+        "sha256_uncompressed": "c8d0052f06eb275000a2e23b2a26818e3261bc5a3060c168c9f078a706caa1d1",
+        "bytes": 3015661
+      },
+      {
+        "archive_path": "Contact-08.png",
+        "repo_path": "versions/0.09/Contact-08.png",
+        "sha256_uncompressed": "3ed47af7eb29b682ce1674988e82678f9912c860dc19600653f6d811c9166948",
+        "bytes": 34575
+      },
+      {
+        "archive_path": "Minimal.py",
+        "repo_path": "versions/0.09/Minimal.py",
+        "sha256_uncompressed": "ae65a3d5d4beab563e7b61b02ecfb29b19a833c2d0a3da120cda047b19b1c168",
+        "bytes": 12978
+      },
+      {
+        "archive_path": "Plates.py",
+        "repo_path": "versions/0.09/Plates.py",
+        "sha256_uncompressed": "22ba1955e2aa6810905206ea1552261a05e248babc01574ba27e2bc0e003db68",
+        "bytes": 1800
+      },
+      {
+        "archive_path": "tests.txt",
+        "repo_path": "versions/0.09/tests.txt",
+        "sha256_uncompressed": "bb982db0d30255b24a87119b594996b9ec4ea192c3d13fd6ff032f52d8d4dcbe",
+        "bytes": 2236
+      }
+    ]
+  }
+]
