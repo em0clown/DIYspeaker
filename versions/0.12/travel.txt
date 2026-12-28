@@ -1,0 +1,25 @@
+Clear lower modules against uncut carrier during vertical insertion
+Clear display face passing through bottom grille
+Clear sliding rear module against main electronics
+Clear USB carrier cable bay
+Clear mute switch travel
+Clear lid rim
+Clear upper face
+Clear central LED cassette and diffuser
+Clear touch board
+Clear mic board
+Clear wire tie bridge
+Clear touch board
+Clear mic board
+Clear wire tie bridge
+Clear flat lower rim moving down
+Clear plate moving down
+Clear acoustic lens moving down
+Clear base boss moving down
+Clear base boss moving down
+Clear base boss moving down
+Clear base boss moving down
+Clear driver extraction after removal of cup
+51 connected exits at height 4.5
+51 connected exits at height 8.6
+All 102 lower outlets connect to the front air path.
