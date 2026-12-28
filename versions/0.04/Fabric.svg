@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<g font-family="DejaVu Sans" fill="#143348" font-size="5">
+<text x="45" y="52" font-size="10">Minimal 0.4   /   Акустическая ткань</text>
+<text x="45" y="65">А3 • масштаб 100 % • вид снаружи • размеры в мм</text>
+<g fill="none" stroke-width=".35">
+<rect x="45" y="82" width="330" height="80" stroke="#173345"/>
+<rect x="53.5" y="88.4" width="313" height="67.2" stroke="#138b80" stroke-dasharray="3 2"/>
+<rect x="182" y="99.5" width="56" height="19" stroke="#bc5720"/>
+</g>
+<text x="210" y="114" text-anchor="middle" fill="#bc5720">ЧАСЫ</text>
+<text x="210" y="145" text-anchor="middle">Верх ↑     •     окно не вырезать</text>
+<text x="45" y="204">Сплошная линия — черновой крой 330 × 80. Пунктир — поверхность кожуха.</text>
+<text x="45" y="215">Припуск срезать после примерки. Не подгибать внутрь. Не клеить по окну.</text>
+<path d="M45 233v6m0 -3h100m0 -3v6" stroke="#143348" stroke-width=".4"/>
+<text x="150" y="238">Контроль 100 мм</text></g></svg>

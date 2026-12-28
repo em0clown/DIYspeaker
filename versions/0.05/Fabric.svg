@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="white"/>
+<g font-family="DejaVu Sans" fill="#192743" font-size="4.3">
+<text x="35" y="33" fill="#166e68" font-size="5" letter-spacing="1.2">MINIMAL  0.5    /    02</text>
+<text x="35" y="50" font-size="10">Раскрой акустической ткани</text>
+<text x="35" y="61">Печать на А3 в масштабе 100 %    •    Размеры в миллиметрах    •    Вид снаружи</text>
+<g fill="none" stroke-width=".34">
+<rect x="35" y="82" width="350" height="84" stroke="#173345"/>
+<rect x="44.35" y="88.9" width="331.3" height="70.2" stroke="#138b80" stroke-dasharray="3 2"/>
+<path d="M48.55 89v70 M371.45 89v70" stroke="#138b80" stroke-dasharray="1 1"/>
+<rect x="182" y="102" width="56" height="19" stroke="#bc5720"/>
+<path d="M210 78v15M210 155v15" stroke="#173345"/>
+</g>
+<text x="210" y="75" text-anchor="middle">ВЕРХ</text>
+<text x="210" y="113" text-anchor="middle" fill="#bc5720">ЧАСЫ</text>
+<text x="210" y="141" text-anchor="middle">Окно оставьте целым</text>
+<text x="35" y="186" font-size="6">Сначала проверьте свечение цифр через один слой ткани.</text>
+<text x="35" y="199">Сплошная линия — черновой крой 350 × 84. Пунктир — развёртка кожуха 331,3 × 70,2.</text>
+<text x="35" y="209">Мелкий пунктир показывает край нахлёста задней панели. В этой зоне оставьте один слой без подгиба.</text>
+<text x="35" y="219">Совместите середину с часами и расправьте ткань к задней панели. Срезайте излишек только после примерки.</text>
+<path d="M35 241v6m0 -3h100m0 -3v6" stroke="#143348" stroke-width=".4"/>
+<text x="141" y="246">Контроль 100 мм</text></g></svg>

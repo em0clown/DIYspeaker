@@ -1,0 +1,8 @@
+Lid with sensors and ring, installed last OK. Additional positions sampled: 168
+Rear strip against internal modules OK. Additional positions sampled: 33
+Clock corner nominal R 57.6365 vs sleeve inside R57.6
+Traceback (most recent call last):
+  File "/workspace/scratch/d58fba10a0a0/minimal10/Travel.py", line 42, in <module>
+    assert shell.intersect(obj[n]).Volume()<.001,('offset band',n)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('offset band', '15_AMP_3')

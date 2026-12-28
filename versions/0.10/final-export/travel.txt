@@ -1,0 +1,21 @@
+Clear unsplit full sleeve cylinder vs lower assembly except display
+Clear full swept volume of display through lower lip into window
+Display clearance, mm 0.383
+Clear panel rail zone vs electronics
+Clear USB carrier vs boards
+Clear switch vs boards
+Clear lid with rear flat
+Clear top cover
+Clear ring and its posts
+Clear ring keys
+Clear ring screw
+Clear ring screw
+Clear ring screw
+Clear ring screw
+Clear slanted light pipe
+Clear light pipe ears
+Clear touch board and clamps
+Clear microphone and clamps
+Clear touch board and clamps
+Clear microphone and clamps
+End of nominal path checks.

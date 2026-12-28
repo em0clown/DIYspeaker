@@ -1,0 +1,210 @@
+01_Floor 47.67 cm3
+14_ESP_1 0.03 cm3
+14_ESP_2 0.03 cm3
+14_ESP_3 0.03 cm3
+14_ESP_4 0.03 cm3
+15_AMP_1 0.03 cm3
+15_AMP_2 0.03 cm3
+15_AMP_3 0.03 cm3
+16_AUX_1 0.03 cm3
+16_AUX_2 0.03 cm3
+Test_Logic 6.63 cm3
+Test_Amp 1.85 cm3
+10_Clamp 0.15 cm3
+11_Clamp 0.15 cm3
+02P_Full 28.9 cm3
+03P_Full 8.56 cm3
+Clear insertion, 50 mm driver through open 02 before 10/11 and rear shell
+02_SideBox 22.1 cm3
+03_Hatch 14.96 cm3
+04_Wrap 27.26 cm3
+05_Spine 7.03 cm3
+13_USB_Stop 0.1 cm3
+05B_Round_M16 5.99 cm3
+17_Touch_1_1 0.04 cm3
+17_Touch_1_2 0.04 cm3
+17_Touch_2_1 0.04 cm3
+17_Touch_2_2 0.04 cm3
+18_Mic_1_1 0.04 cm3
+18_Mic_1_2 0.04 cm3
+18_Mic_2_1 0.04 cm3
+18_Mic_2_2 0.04 cm3
+06P_Short 25.87 cm3
+08P_Pixel 2.32 cm3
+06_Lid 26.58 cm3
+19_Ring_1 0.05 cm3
+19_Ring_2 0.05 cm3
+19_Ring_3 0.05 cm3
+19_Ring_4 0.05 cm3
+08_Diffuser 2.21 cm3
+Test_Ring 5.69 cm3
+09_Inlay 0.02 cm3
+07_Surface 10.86 cm3
+12_Tab 0.19 cm3
+Test_Rail 0.88 cm3
+Test_Slide 0.73 cm3
+Test_Mic 1.91 cm3
+Test_Skin 0.98 cm3
+Test_Clock 1.07 cm3
+Test_Speaker 1.96 cm3
+Test_Profile 2.19 cm3
+Test_Touch 1.92 cm3
+Test_Threads 2.24 cm3
+Test_Ports 2.43 cm3
+Test_USB 1.65 cm3
+Left and right rear panel seats, both panels: 0 nominal clearance and zero overlap
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+Clear ESP32
+Clear AMP
+Clear AuxBoard
+Clear S_14_ESP_1
+Clear S_14_ESP_2
+Clear S_14_ESP_3
+Clear S_14_ESP_4
+Clear S_15_AMP_1
+Clear S_15_AMP_2
+Clear S_15_AMP_3
+Clear S_16_AUX_1
+Clear S_16_AUX_2
+Clear USB_Stop-1
+Clear USB_Stop1
+Clear S_17_Touch_1_1
+Clear S_17_Touch_1_2
+Clear S_17_Touch_2_1
+Clear S_17_Touch_2_2
+Clear S_18_Mic_1_1
+Clear S_18_Mic_1_2
+Clear S_18_Mic_2_1
+Clear S_18_Mic_2_2
+Clear S_Optic-13.65
+Clear S_Optic13.65
+Clear S_19_Ring_1
+Clear S_19_Ring_2
+Clear S_19_Ring_3
+Clear S_19_Ring_4
+Clear ClockPCB
+Clear Digits
+Clear J1
+Clear Solder
+Clear M2_1
+Clear M2_2
+Clear M2_3
+Clear M2_4
+Clear Pin0
+Clear Pin1
+Clear Pin2
+Clear Pin3
+Clear Mute
+Clear TTP_L
+Clear TTP_R
+Clear Mic1
+Clear Mic2
+Clear WS2812B
+Clear Basket
+Clear Magnet
+Clear Rim
+Clear Cap
+Clear USB_PCB
+Clear USB_shell
+Clear Header_L
+Clear Header_R
+Clear HatchScrew00
+Clear HatchScrew01
+Clear ClipScrew0
+Clear HatchScrew10
+Clear HatchScrew11
+Clear ClipScrew1
+Clear CSK0
+Clear CSK1
+Clear CSK2
+Clear CSK3
+Clear LidScrew0
+Clear LidScrew1
+Clear LidScrew2
+Clear LidScrew3
+M16 alternate OK
+Alternate full enclosure, tray, pixel OK
+Distance, mm WS2812B 08_Diffuser 0.7
+Distance, mm WS2812B 03_Hatch 0.713
+Distance, mm Mic1 03_Hatch 0.4
+Distance, mm TTP_R 02_SideBox 0.6
+Distance, mm WS2812B 04_Wrap 1.1
+Distance, mm Magnet 03_Hatch 0.6
+W254_14_ESP_1 0.06 cm3
+W254_14_ESP_2 0.06 cm3
+W254_14_ESP_3 0.06 cm3
+W254_14_ESP_4 0.06 cm3
+Clear ESP width 25.4
+W280_14_ESP_1 0.04 cm3
+W280_14_ESP_2 0.04 cm3
+W280_14_ESP_3 0.04 cm3
+W280_14_ESP_4 0.04 cm3
+Clear ESP width 28
+Closed oriented STL/Alt_Pixel/02P_Full.stl
+Closed oriented STL/Alt_Pixel/03P_Full.stl
+Closed oriented STL/Alt_Pixel/06P_Short.stl
+Closed oriented STL/Alt_Pixel/08P_Pixel.stl
+Closed oriented STL/Body/01_Floor.stl
+Closed oriented STL/Body/02_SideBox.stl
+Closed oriented STL/Body/03_Hatch.stl
+Closed oriented STL/Body/04_Wrap.stl
+Closed oriented STL/Body/05_Spine.stl
+Closed oriented STL/Body/06_Lid.stl
+Closed oriented STL/Body/07_Surface.stl
+Closed oriented STL/Body/08_Diffuser.stl
+Closed oriented STL/Body/09_Inlay.stl
+Closed oriented STL/Body/10_Clamp.stl
+Closed oriented STL/Body/11_Clamp.stl
+Closed oriented STL/Body/13_USB_Stop.stl
+Closed oriented STL/Body/14_ESP_1.stl
+Closed oriented STL/Body/14_ESP_2.stl
+Closed oriented STL/Body/14_ESP_3.stl
+Closed oriented STL/Body/14_ESP_4.stl
+Closed oriented STL/Body/15_AMP_1.stl
+Closed oriented STL/Body/15_AMP_2.stl
+Closed oriented STL/Body/15_AMP_3.stl
+Closed oriented STL/Body/16_AUX_1.stl
+Closed oriented STL/Body/16_AUX_2.stl
+Closed oriented STL/Body/17_Touch_1_1.stl
+Closed oriented STL/Body/17_Touch_1_2.stl
+Closed oriented STL/Body/17_Touch_2_1.stl
+Closed oriented STL/Body/17_Touch_2_2.stl
+Closed oriented STL/Body/18_Mic_1_1.stl
+Closed oriented STL/Body/18_Mic_1_2.stl
+Closed oriented STL/Body/18_Mic_2_1.stl
+Closed oriented STL/Body/18_Mic_2_2.stl
+Closed oriented STL/Body/19_Ring_1.stl
+Closed oriented STL/Body/19_Ring_2.stl
+Closed oriented STL/Body/19_Ring_3.stl
+Closed oriented STL/Body/19_Ring_4.stl
+Closed oriented STL/ESP_254/W254_14_ESP_1.stl
+Closed oriented STL/ESP_254/W254_14_ESP_2.stl
+Closed oriented STL/ESP_254/W254_14_ESP_3.stl
+Closed oriented STL/ESP_254/W254_14_ESP_4.stl
+Closed oriented STL/ESP_280/W280_14_ESP_1.stl
+Closed oriented STL/ESP_280/W280_14_ESP_2.stl
+Closed oriented STL/ESP_280/W280_14_ESP_3.stl
+Closed oriented STL/ESP_280/W280_14_ESP_4.stl
+Closed oriented STL/Option_M16/05B_Round_M16.stl
+Closed oriented STL/Option_Tab/12_Tab.stl
+Closed oriented STL/Samples/Test_Amp.stl
+Closed oriented STL/Samples/Test_Clock.stl
+Closed oriented STL/Samples/Test_Logic.stl
+Closed oriented STL/Samples/Test_Mic.stl
+Closed oriented STL/Samples/Test_Ports.stl
+Closed oriented STL/Samples/Test_Profile.stl
+Closed oriented STL/Samples/Test_Rail.stl
+Closed oriented STL/Samples/Test_Ring.stl
+Closed oriented STL/Samples/Test_Skin.stl
+Closed oriented STL/Samples/Test_Slide.stl
+Closed oriented STL/Samples/Test_Speaker.stl
+Closed oriented STL/Samples/Test_Threads.stl
+Closed oriented STL/Samples/Test_Touch.stl
+Closed oriented STL/Samples/Test_USB.stl
+STEP readback OK Layout-Pixel.step 92
+STEP readback OK Exploded.step 101
+STEP readback OK Minimal-0.10.step 33
+STEP readback OK Layout-0.10.step 101
+Body XYZ, mm: 118.6 120.1000001008378 65.02
+Minimum Z, mm: 0.0

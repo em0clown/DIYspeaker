@@ -1,0 +1,68 @@
+01_Floor 51.98 cm3
+10_Clamp 0.15 cm3
+11_Clamp 0.15 cm3
+02_SideBox 28.9 cm3
+03_Hatch 8.56 cm3
+04_Wrap 27.26 cm3
+05_Spine 6.31 cm3
+05B_Round_M16 5.62 cm3
+06_Lid 26.92 cm3
+08_Diffuser 1.46 cm3
+09_Inlay 0.02 cm3
+07_Surface 10.86 cm3
+12_Tab 0.19 cm3
+Test_Rail 0.88 cm3
+Test_Slide 0.69 cm3
+Test_Mic 1.6 cm3
+Test_Clock 1.17 cm3
+Test_Speaker 1.96 cm3
+Test_Touch 1.49 cm3
+Test_Threads 2.27 cm3
+Test_Ports 2.43 cm3
+Test_USB 1.23 cm3
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+Closed oriented STL/Body/01_Floor.stl
+Closed oriented STL/Body/02_SideBox.stl
+Closed oriented STL/Body/03_Hatch.stl
+Closed oriented STL/Body/04_Wrap.stl
+Closed oriented STL/Body/05_Spine.stl
+Closed oriented STL/Body/06_Lid.stl
+Closed oriented STL/Body/07_Surface.stl
+Closed oriented STL/Body/08_Diffuser.stl
+Closed oriented STL/Body/09_Inlay.stl
+Closed oriented STL/Body/10_Clamp.stl
+Closed oriented STL/Body/11_Clamp.stl
+Closed oriented STL/Option_M16/05B_Round_M16.stl
+Closed oriented STL/Option_Tab/12_Tab.stl
+Closed oriented STL/Samples/Test_Clock.stl
+Closed oriented STL/Samples/Test_Mic.stl
+Closed oriented STL/Samples/Test_Ports.stl
+Closed oriented STL/Samples/Test_Rail.stl
+Closed oriented STL/Samples/Test_Slide.stl
+Closed oriented STL/Samples/Test_Speaker.stl
+Closed oriented STL/Samples/Test_Threads.stl
+Closed oriented STL/Samples/Test_Touch.stl
+Closed oriented STL/Samples/Test_USB.stl
+Clear ESP32
+Clear AMP
+Clear Display
+Clear Mute
+Clear TTP_L
+Clear TTP_R
+Clear Mic1
+Clear Mic2
+Clear Pixel
+Clear Cone
+Clear Rim
+Clear USB_PCB
+Clear USB_shell
+Clear M16. Completed.
+STEP readback OK Minimal-07.step 11
+STEP readback OK Layout-07.step 24
+Body XYZ, mm: 118.6 120.1000001008378 65.02
+Minimum Z, mm: 0.0
+00_Samples 9 OK
+01_Black 3 OK
+02_Black 7 OK
+03_Opal 1 OK
